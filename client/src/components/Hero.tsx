@@ -128,7 +128,7 @@ export default function Hero() {
               }}
             ></motion.div>
 
-            <div className="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white shadow-lg relative bg-gradient-to-br from-[#E5E5E5]/30 to-[#007ACC]/10 flex items-center justify-center">
+            <div className="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white shadow-lg relative">
               <motion.div
                 animate={{ 
                   rotate: [0, 360],
@@ -154,19 +154,11 @@ export default function Hero() {
                 </div>
               </motion.div>
 
-              <motion.span 
-                className="text-6xl text-[#007ACC]/70 font-bold relative z-10"
-                animate={{ 
-                  scale: [1, 1.05, 1],
-                }}
-                transition={{ 
-                  duration: 2, 
-                  repeat: Infinity,
-                  repeatType: "reverse"
-                }}
-              >
-                TA
-              </motion.span>
+              <img 
+                src="/images/profile/profile-photo.jpg" 
+                alt="Phạm Tuấn Anh" 
+                className="w-full h-full object-cover"
+              />
             </div>
 
             <motion.div 
