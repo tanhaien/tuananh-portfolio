@@ -12,6 +12,7 @@ export default function Header() {
     { label: "Giới thiệu", href: "#about", icon: "fas fa-user" },
     { label: "Kinh nghiệm", href: "#experience", icon: "fas fa-briefcase" },
     { label: "Dự án", href: "#projects", icon: "fas fa-laptop-code" },
+    { label: "Giải pháp", href: "#solutions", icon: "fas fa-lightbulb" },
     { label: "Ấn phẩm", href: "#publications", icon: "fas fa-book" },
     { label: "Liên hệ", href: "#contact", icon: "fas fa-envelope" }
   ];
