@@ -64,6 +64,9 @@ export default function Footer() {
                 <a href="#publications" className="text-sm hover:text-[#007ACC] transition-colors flex items-center">
                   <i className="fas fa-chevron-right text-xs mr-2 text-[#007ACC]"></i> Publications
                 </a>
+                <a href="#collaborators" className="text-sm hover:text-[#007ACC] transition-colors flex items-center">
+                  <i className="fas fa-chevron-right text-xs mr-2 text-[#007ACC]"></i> Collaborators
+                </a>
                 <a href="#contact" className="text-sm hover:text-[#007ACC] transition-colors flex items-center">
                   <i className="fas fa-chevron-right text-xs mr-2 text-[#007ACC]"></i> Contact
                 </a>

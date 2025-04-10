@@ -5,6 +5,7 @@ import Experience from "@/components/Experience";
 import Projects from "@/components/Projects";
 import Solutions from "@/components/Solutions";
 import Publications from "@/components/Publications";
+import Collaborators from "@/components/Collaborators";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import { useEffect } from "react";
@@ -48,6 +49,7 @@ export default function Home() {
         <Projects />
         <Solutions />
         <Publications />
+        <Collaborators />
         <Contact />
       </main>
       <Footer />
