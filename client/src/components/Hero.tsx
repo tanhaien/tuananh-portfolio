@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 
 export default function Hero() {
   // Tạo một mảng các lĩnh vực kỹ năng để hiệu ứng typing
-  const skills = ["AI Engineer", "EdgeAI Specialist", "IoT Researcher", "Computer Vision Expert"];
+  const skills = ["Kỹ sư AI", "Chuyên gia EdgeAI", "Nghiên cứu IoT", "Thị giác máy tính"];
 
   return (
     <section id="home" className="min-h-screen pt-24 bg-gradient-to-b from-[#E5E5E5]/20 to-white">
@@ -24,14 +24,14 @@ export default function Hero() {
           </motion.div>
           
           <h1 className="text-4xl md:text-5xl font-bold mb-4">
-            <span className="block">AI Engineer</span>
+            <span className="block">Kỹ sư AI</span>
             <motion.span 
               className="block mt-2 text-[#007ACC]"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.6 }}
             >
-              & IoT Researcher
+              & Nghiên cứu IoT
             </motion.span>
           </h1>
           
@@ -41,8 +41,23 @@ export default function Hero() {
             animate={{ opacity: 1 }}
             transition={{ duration: 0.5, delay: 0.9 }}
           >
-            Developing cutting-edge solutions at the intersection of AI and IoT with 3+ years of experience in Computer Vision, Large Language Models, and Agentic AI.
+            Chuyên gia với hơn 3 năm kinh nghiệm phát triển và ứng dụng các giải pháp công nghệ tiên tiến tại điểm giao thoa giữa AI và IoT, đặc biệt là Thị giác máy tính, Mô hình ngôn ngữ lớn và AI tác tử.
           </motion.p>
+
+          <motion.div
+            className="mb-6 p-4 bg-gradient-to-r from-[#007ACC]/10 to-transparent rounded-lg border-l-4 border-[#007ACC]"
+            initial={{ opacity: 0, x: -20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.6, delay: 1.1 }}
+          >
+            <h3 className="font-bold text-[#007ACC] mb-2 flex items-center">
+              <i className="fas fa-handshake mr-2"></i>
+              Hợp tác dự án
+            </h3>
+            <p className="text-sm text-gray-700 leading-relaxed">
+              Hiện đang tìm kiếm cơ hội hợp tác trong các dự án về <strong>EdgeAI</strong>, <strong>Tối ưu hóa mô hình AI</strong> và <strong>Ứng dụng thị giác máy tính</strong> trong công nghiệp và nông nghiệp. Với nền tảng kiến thức sâu rộng và kinh nghiệm thực tế tại <strong>FPT AI Center</strong> và <strong>PTIT</strong>, tôi có thể đóng góp hiệu quả vào các dự án đòi hỏi chuyên môn cao về AI và IoT.
+            </p>
+          </motion.div>
           
           <motion.div 
             className="flex flex-wrap gap-4"
@@ -52,21 +67,24 @@ export default function Hero() {
           >
             <a 
               href="#contact" 
-              className="bg-[#007ACC] text-white px-6 py-3 rounded-md font-medium hover:bg-[#007ACC]/90 transition-colors"
+              className="bg-[#007ACC] text-white px-6 py-3 rounded-md font-medium hover:bg-[#007ACC]/90 transition-colors flex items-center"
             >
-              Liên hệ ngay
+              <i className="fas fa-envelope mr-2"></i>
+              Liên hệ hợp tác
             </a>
             <a 
               href="#experience" 
-              className="border border-[#007ACC] text-[#007ACC] px-6 py-3 rounded-md font-medium hover:bg-[#007ACC]/10 transition-colors"
+              className="border border-[#007ACC] text-[#007ACC] px-6 py-3 rounded-md font-medium hover:bg-[#007ACC]/10 transition-colors flex items-center"
             >
+              <i className="fas fa-briefcase mr-2"></i>
               Xem kinh nghiệm
             </a>
             <a 
-              href="#publications" 
-              className="border border-gray-300 text-gray-700 px-6 py-3 rounded-md font-medium hover:bg-gray-100 transition-colors"
+              href="#projects" 
+              className="border border-gray-300 text-gray-700 px-6 py-3 rounded-md font-medium hover:bg-gray-100 transition-colors flex items-center"
             >
-              Xem các ấn phẩm nghiên cứu
+              <i className="fas fa-laptop-code mr-2"></i>
+              Dự án nổi bật
             </a>
           </motion.div>
           
@@ -87,6 +105,14 @@ export default function Hero() {
                 {skill}
               </motion.span>
             ))}
+            <motion.span
+              className="bg-[#007ACC]/20 px-3 py-1 rounded-full text-sm text-[#007ACC] font-medium"
+              initial={{ opacity: 0, scale: 0.8 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.3, delay: 1.9 }}
+            >
+              <i className="fas fa-certificate mr-1"></i> Chứng chỉ SoftBank AI
+            </motion.span>
           </motion.div>
         </motion.div>
         
@@ -181,6 +207,18 @@ export default function Hero() {
             >
               <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#007ACC] shadow-md">
                 <i className="fas fa-code text-sm"></i>
+              </div>
+            </motion.div>
+
+            <motion.div 
+              className="absolute -top-10 left-10 p-3 bg-white rounded-lg shadow-lg"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 2, duration: 0.5 }}
+            >
+              <div className="text-xs text-gray-700 flex items-center">
+                <i className="fas fa-check-circle text-green-500 mr-1"></i>
+                <span>Nhận dự án mới từ tháng 5/2025</span>
               </div>
             </motion.div>
           </div>
