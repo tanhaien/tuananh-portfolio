@@ -160,8 +160,8 @@ export const projectsData = [
 // Publications Data
 export const publicationsData = [
   {
-    title: "Leveraging Edge Intelligence for Solar Energy Management in Smart Grids",
-    journal: "IEEE Access",
+    title: "Ứng Dụng Trí Tuệ Nhân Tạo Trên Edge Cho Quản Lý Năng Lượng Mặt Trời Trong Lưới Điện Thông Minh",
+    journal: "Tạp chí IEEE Access (Q1, SCIE)",
     year: "2025",
     imageUrl: "/images/publications/research-paper.svg",
     journalLogo: "/images/publications/ieee-logo.svg",
@@ -180,8 +180,8 @@ export const publicationsData = [
     url: ""
   },
   {
-    title: "An Efficiency Edge-based Plant Disease Detection Model Using Enriched Dataset and Deep Convolutional Neural Network",
-    journal: "RIVF",
+    title: "Mô Hình Phát Hiện Bệnh Cây Trồng Hiệu Quả Trên Edge Sử Dụng Tập Dữ Liệu Làm Giàu và Mạng Nơ-ron Tích Chập Sâu",
+    journal: "Hội nghị Quốc tế RIVF (IEEE)",
     year: "2023",
     imageUrl: "/images/publications/research-paper.svg",
     journalLogo: "",
@@ -190,8 +190,8 @@ export const publicationsData = [
     url: "https://ieeexplore.ieee.org"
   },
   {
-    title: "An IDS-Based DNN Model Deployed on the Edge Network to Detect Industrial IoT Attacks",
-    journal: "ICITconf",
+    title: "Mô Hình IDS Dựa Trên DNN Triển Khai Trên Mạng Edge Để Phát Hiện Tấn Công IoT Công Nghiệp",
+    journal: "Hội nghị Quốc tế về Công nghệ Thông tin (ICIT)",
     year: "2023",
     imageUrl: "/images/publications/research-paper.svg",
     journalLogo: "",
@@ -200,8 +200,8 @@ export const publicationsData = [
     url: "https://icitconf.org"
   },
   {
-    title: "A Novel Light-Weight DCNN Model for Classifying Plant Diseases on Internet of Things Edge Devices",
-    journal: "Mendel – Soft Computing Journal",
+    title: "Mô Hình DCNN Nhẹ Mới Cho Phân Loại Bệnh Cây Trồng Trên Các Thiết Bị IoT Edge",
+    journal: "Tạp chí Mendel – Soft Computing (Q2, SCIE)",
     year: "2022",
     imageUrl: "/images/publications/research-paper.svg",
     journalLogo: "",

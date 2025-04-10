@@ -13,7 +13,7 @@ export default function Publications() {
           viewport={{ once: true }}
         >
           <span className="relative inline-block">
-            Công Bố Khoa Học
+            Công Trình Nghiên Cứu
             <div className="absolute bottom-0 left-0 right-0 mx-auto w-1/4 h-1 bg-[#007ACC]"></div>
           </span>
         </motion.h2>
@@ -27,7 +27,7 @@ export default function Publications() {
         >
           <div className="mb-12">
             <div className="flex items-center mb-6">
-              <h3 className="text-xl font-semibold text-[#007ACC]">Journal Articles & Conference Papers</h3>
+              <h3 className="text-xl font-semibold text-[#007ACC]">Công Trình Nghiên Cứu</h3>
               <div className="flex-grow border-t border-gray-200 ml-4"></div>
             </div>
             
