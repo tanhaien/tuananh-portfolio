@@ -24,7 +24,7 @@ export default function Hero() {
           </motion.div>
 
           <h1 className="text-4xl md:text-5xl font-bold mb-4">
-            <span className="block">Kỹ sư AI & IoT</span>
+            <span className="block">Thạc sĩ khoa học dữ liệu và trí tuệ nhân tạo</span>
           </h1>
 
           <motion.p 
@@ -33,7 +33,7 @@ export default function Hero() {
             animate={{ opacity: 1 }}
             transition={{ duration: 0.5, delay: 0.9 }}
           >
-            Chuyên gia với hơn 3 năm kinh nghiệm phát triển và ứng dụng các giải pháp công nghệ tiên tiến tại điểm giao thoa giữa AI và IoT, đặc biệt là Thị giác máy tính, Mô hình ngôn ngữ lớn và AI tác tử.
+            Với hơn 3 năm kinh nghiệm phát triển và ứng dụng các giải pháp công nghệ tiên tiến tại điểm giao thoa giữa AI và IoT, đặc biệt là Thị giác máy tính, Mô hình ngôn ngữ lớn và AI tác tử.
           </motion.p>
 
           <motion.div
@@ -47,8 +47,8 @@ export default function Hero() {
               Hợp tác dự án
             </h3>
             <p className="text-sm text-gray-700 leading-relaxed">
-              Hiện đang tìm kiếm cơ hội hợp tác trong các dự án về <strong>EdgeAI</strong>, <strong>Tối ưu hóa mô hình AI</strong> và <strong>Ứng dụng thị giác máy tính</strong> trong công nghiệp và nông nghiệp. Với nền tảng kiến thức sâu rộng và kinh nghiệm thực tế tại <strong>FPT AI Center</strong> và <strong>PTIT</strong>, tôi có thể đóng góp hiệu quả vào các dự án đòi hỏi chuyên môn cao về AI và IoT.
-            </p>
+                Hiện đang tìm kiếm cơ hội hợp tác trong các dự án về <strong>EdgeAI</strong>, <strong>Tối ưu hóa mô hình AI</strong> và <strong>Ứng dụng thị giác máy tính</strong> trong công nghiệp và nông nghiệp. Với nền tảng kiến thức sâu rộng và kinh nghiệm thực tế tại <strong>FPT AI Center</strong> và <strong>Học viện Công nghệ Bưu chính Viễn thông</strong>, tôi có thể đóng góp hiệu quả vào các dự án đòi hỏi chuyên môn cao về AI và IoT.
+              </p>
           </motion.div>
 
           <motion.div 

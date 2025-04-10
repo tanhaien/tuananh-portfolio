@@ -79,7 +79,7 @@ export default function Header() {
           </div>
           <div>
             <h1 className="text-xl font-bold text-[#2D2D2D]">Phạm Tuấn Anh</h1>
-            <p className="text-xs text-gray-500 -mt-1">AI Engineer & IoT Researcher</p>
+            <p className="text-xs text-gray-500 -mt-1">Thạc sĩ khoa học dữ liệu và trí tuệ nhân tạo</p>
           </div>
         </motion.div>
         
