@@ -13,7 +13,7 @@ export default function Collaborators() {
           viewport={{ once: true }}
           className="text-center mb-12"
         >
-          <h2 className="text-3xl font-bold mb-4">Đồng Nghiệp & Cộng Tác Viên</h2>
+          <h2 className="text-3xl font-bold mb-4">Cộng Tác Cùng Các Giáo Sư Và Chuyên Gia</h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
             Tôi có vinh dự được làm việc và học hỏi từ những nhà nghiên cứu, giáo sư và chuyên gia xuất sắc trong lĩnh vực AI và Khoa học Dữ liệu.
           </p>
