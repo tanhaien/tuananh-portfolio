@@ -310,13 +310,13 @@ export const collaboratorsData = [
   },
   {
     name: "TS. Khoa NGUYEN",
-    title: "Cố vấn kỹ thuật AI",
-    organization: "FPT AI Center & VINAI Research",
-    description: "Chuyên gia về AI và Deep Learning với nhiều năm kinh nghiệm trong lĩnh vực học máy và triển khai các mô hình AI trong sản xuất. Cố vấn cho các dự án EdgeAI và tối ưu hóa mô hình.",
-    imageUrl: "/images/collaborators/khoa-nguyen.svg", // Added placeholder
+    title: "AI Engineer",
+    organization: "FPT Software AI Center",
+    description: "I am an AI Engineer at FPT Software AI Center, where I work on developing and implementing AI solutions for vision inspection and robotic applications. I have a master's degree in electrical engineering from National Taiwan University of Science and Technology, where I focused on Computer Vision and Image Processing. My thesis was on normal surface and road obstacle detection by discrepancy network based on RGB-D data. I have also published two papers in prestigious journals on motor fault detection and self-supervised learning for drivable areas and road anomaly segmentation. I am passionate about applying technology and AI to solve social problems and improve people's lives. I am always looking for cool AI projects to join and learn from, and I enjoy sharing my knowledge and experience with others.",
+    imageUrl: "/images/collaborators/khoa-nguyen.svg",
     email: "khoanguyen@fptsoftware.com",
     googleScholar: "https://scholar.google.com/citations?user=KhoaNguyen",
-    publications: 5
+    publications: 2
   },
   {
     name: "TS. Phạm Văn C",

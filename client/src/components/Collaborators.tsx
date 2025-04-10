@@ -37,6 +37,11 @@ export default function Collaborators() {
                         src={collaborator.imageUrl} 
                         alt={collaborator.name} 
                         className="w-full h-full object-cover rounded-full border-2 border-[#007ACC]/20"
+                        onError={(e) => {
+                          console.error(`Failed to load image: ${collaborator.imageUrl}`);
+                          e.currentTarget.onerror = null;
+                          e.currentTarget.src = "https://via.placeholder.com/150";
+                        }}
                       />
                     ) : (
                       <i className="fas fa-user-tie text-2xl"></i>
