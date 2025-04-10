@@ -31,12 +31,12 @@ export default function Collaborators() {
             >
               <div className="p-6">
                 <div className="flex items-center mb-4">
-                  <div className="w-16 h-16 bg-[#007ACC]/10 rounded-full flex items-center justify-center text-[#007ACC] mr-4">
+                  <div className="w-16 h-16 bg-[#007ACC]/10 rounded-full flex items-center justify-center text-[#007ACC] mr-4 overflow-hidden">
                     {collaborator.imageUrl ? (
                       <img 
                         src={collaborator.imageUrl} 
                         alt={collaborator.name} 
-                        className="w-full h-full object-cover rounded-full"
+                        className="w-full h-full object-cover rounded-full border-2 border-[#007ACC]/20"
                       />
                     ) : (
                       <i className="fas fa-user-tie text-2xl"></i>

@@ -303,7 +303,7 @@ export const collaboratorsData = [
     title: "Cố vấn kỹ thuật AI",
     organization: "FPT AI Center & VINAI Research",
     description: "Chuyên gia về AI và Deep Learning với nhiều năm kinh nghiệm trong lĩnh vực học máy và triển khai các mô hình AI trong sản xuất. Cố vấn cho các dự án EdgeAI và tối ưu hóa mô hình.",
-    imageUrl: "",
+    imageUrl: "/images/collaborators/khoa-nguyen.svg", // Added placeholder
     email: "khoanguyen@fptsoftware.com",
     googleScholar: "https://scholar.google.com/citations?user=KhoaNguyen",
     publications: 5
