@@ -157,7 +157,7 @@ export default function Hero() {
               <img 
                 src="/images/profile/profile-photo.jpg" 
                 alt="Phạm Tuấn Anh" 
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover filter brightness-95 contrast-95 saturate-75"
               />
             </div>
 
