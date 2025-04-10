@@ -28,17 +28,57 @@ export default function Projects() {
               transition={{ duration: 0.5, delay: index * 0.1 }}
               viewport={{ once: true, margin: "-100px" }}
             >
-              <div className="h-48 bg-[#E5E5E5]/20 relative overflow-hidden">
-                <div className="absolute inset-0 flex items-center justify-center text-4xl text-[#007ACC]/30 group-hover:scale-110 transition-transform">
-                  <i className={`fas ${project.icon}`}></i>
+              {project.imageUrl ? (
+                <div className="h-48 relative overflow-hidden bg-white flex items-center justify-center">
+                  <img 
+                    src={project.imageUrl} 
+                    alt={project.title} 
+                    className="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-300"
+                  />
                 </div>
-              </div>
+              ) : (
+                <div className="h-48 bg-[#E5E5E5]/20 relative overflow-hidden">
+                  <div className="absolute inset-0 flex items-center justify-center text-4xl text-[#007ACC]/30 group-hover:scale-110 transition-transform">
+                    <i className={`fas ${project.icon}`}></i>
+                  </div>
+                </div>
+              )}
+              
               <div className="p-6">
-                <h3 className="text-lg font-bold mb-2 group-hover:text-[#007ACC] transition-colors">{project.title}</h3>
-                <p className="text-sm text-gray-600 mb-2">{project.organization}, {project.year}</p>
-                <p className="text-sm text-gray-700 mb-4">
+                <div className="flex justify-between items-start mb-3">
+                  <div>
+                    <h3 className="text-lg font-bold group-hover:text-[#007ACC] transition-colors">{project.title}</h3>
+                    <p className="text-sm text-gray-600">{project.organization}, {project.year}</p>
+                  </div>
+                  {project.partnerLogo && (
+                    <img 
+                      src={project.partnerLogo} 
+                      alt="Partner logo" 
+                      className="w-10 h-10 object-contain"
+                    />
+                  )}
+                </div>
+                
+                <p className="text-sm text-gray-700 mb-3">
                   {project.description}
                 </p>
+                
+                {project.partnerDescription && (
+                  <div className="mb-3 bg-[#E5E5E5]/30 p-2 rounded text-xs text-gray-700 italic">
+                    <p>{project.partnerDescription}</p>
+                    {project.partnerUrl && (
+                      <a 
+                        href={project.partnerUrl} 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        className="text-[#007ACC] hover:underline mt-1 inline-block"
+                      >
+                        Tìm hiểu thêm
+                      </a>
+                    )}
+                  </div>
+                )}
+                
                 <div className="flex flex-wrap gap-2">
                   {project.technologies.map((tech, i) => (
                     <span key={i} className="text-xs bg-[#E5E5E5]/40 px-2 py-1 rounded-full">{tech}</span>

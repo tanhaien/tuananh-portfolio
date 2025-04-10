@@ -25,39 +25,125 @@ export default function Publications() {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <div className="mb-8">
-            <h3 className="text-xl font-semibold mb-4 text-[#007ACC]">Journal Articles & Conference Papers</h3>
-            <ul className="space-y-4">
+          <div className="mb-12">
+            <div className="flex items-center mb-6">
+              <h3 className="text-xl font-semibold text-[#007ACC]">Journal Articles & Conference Papers</h3>
+              <div className="flex-grow border-t border-gray-200 ml-4"></div>
+            </div>
+            
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {publicationsData.map((publication, index) => (
-                <motion.li 
+                <motion.div 
                   key={index}
-                  className="border-l-4 border-[#007ACC]/70 pl-4 py-1"
-                  initial={{ opacity: 0, x: -20 }}
-                  whileInView={{ opacity: 1, x: 0 }}
+                  className="flex gap-4"
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.4, delay: index * 0.1 }}
                   viewport={{ once: true }}
                 >
-                  <p className="text-gray-800 font-medium">{publication.title}</p>
-                  <p className="text-sm text-gray-600">{publication.journal}, {publication.year}</p>
-                </motion.li>
+                  {publication.imageUrl && (
+                    <div className="w-24 h-24 flex-shrink-0">
+                      <img 
+                        src={publication.imageUrl} 
+                        alt="Publication" 
+                        className="w-full h-full object-contain"
+                      />
+                    </div>
+                  )}
+                  
+                  <div className="flex-grow">
+                    <div className="flex items-start justify-between mb-2">
+                      <h4 className="text-gray-800 font-medium">{publication.title}</h4>
+                      {publication.journalLogo && (
+                        <img 
+                          src={publication.journalLogo} 
+                          alt="Journal logo" 
+                          className="w-8 h-8 object-contain ml-2"
+                        />
+                      )}
+                    </div>
+                    
+                    <div className="flex items-center mb-2">
+                      <span className="text-sm text-gray-600 mr-2">{publication.journal}, {publication.year}</span>
+                      {publication.doi && (
+                        <span className="text-xs text-[#007ACC] bg-[#E5E5E5]/40 px-2 py-1 rounded-full">
+                          DOI: {publication.doi}
+                        </span>
+                      )}
+                    </div>
+                    
+                    {publication.abstract && (
+                      <div className="bg-[#E5E5E5]/20 p-2 rounded mb-2">
+                        <p className="text-xs text-gray-700 italic">
+                          {publication.abstract}
+                        </p>
+                      </div>
+                    )}
+                    
+                    {publication.url && (
+                      <a 
+                        href={publication.url} 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        className="text-xs text-[#007ACC] hover:underline inline-flex items-center"
+                      >
+                        <i className="fas fa-external-link-alt mr-1"></i>
+                        Xem bài báo
+                      </a>
+                    )}
+                  </div>
+                </motion.div>
               ))}
-            </ul>
+            </div>
           </div>
           
           <div>
-            <h3 className="text-xl font-semibold mb-4 text-[#007ACC]">Awards & Certifications</h3>
+            <div className="flex items-center mb-6">
+              <h3 className="text-xl font-semibold text-[#007ACC]">Awards & Certifications</h3>
+              <div className="flex-grow border-t border-gray-200 ml-4"></div>
+            </div>
+            
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {awardsData.map((award, index) => (
                 <motion.div 
                   key={index}
-                  className="bg-[#E5E5E5]/20 p-4 rounded-lg"
+                  className="bg-white border border-[#E5E5E5] p-4 rounded-lg shadow-sm hover:shadow-md transition-shadow"
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.4, delay: index * 0.05 }}
                   viewport={{ once: true }}
                 >
-                  <p className="text-gray-800 font-medium">{award.title}</p>
-                  <p className="text-sm text-gray-600">{award.details}</p>
+                  <div className="flex items-start">
+                    {award.logoUrl && (
+                      <img 
+                        src={award.logoUrl} 
+                        alt="Organization logo" 
+                        className="w-10 h-10 object-contain mr-3"
+                      />
+                    )}
+                    <div>
+                      <h4 className="text-gray-800 font-medium">{award.title}</h4>
+                      <p className="text-sm text-gray-600 mb-2">{award.details}</p>
+                      
+                      {award.description && (
+                        <p className="text-xs text-gray-700 italic mb-2">
+                          {award.description}
+                        </p>
+                      )}
+                      
+                      {award.issuerUrl && (
+                        <a 
+                          href={award.issuerUrl} 
+                          target="_blank" 
+                          rel="noopener noreferrer"
+                          className="text-xs text-[#007ACC] hover:underline inline-flex items-center"
+                        >
+                          <i className="fas fa-certificate mr-1"></i>
+                          Tổ chức cấp chứng chỉ
+                        </a>
+                      )}
+                    </div>
+                  </div>
                 </motion.div>
               ))}
             </div>
