@@ -279,6 +279,16 @@ export const awardsData = [
 // Collaborators Data
 export const collaboratorsData = [
   {
+    name: "PGS.TS. Hoàng Trọng Minh",
+    title: "Giảng viên, Trưởng bộ môn mạng viễn thông",
+    organization: "Học viện Công nghệ Bưu chính Viễn thông (PTIT)",
+    description: "Chuyên gia về điều khiển thông minh, bảo mật và hiệu suất mạng trong điện toán biên di động và mạng di động 5G. Áp dụng phân tích toán học để mô hình hóa và phân tích hành vi của các hệ thống phức tạp.",
+    imageUrl: "/images/collaborators/hoang-trong-minh.jpg",
+    email: "hoangminhtrong@ptit.edu.vn",
+    googleScholar: "https://scholar.google.com/citations?user=HTMinhPTIT",
+    publications: 6
+  },
+  {
     name: "GS.TS. Nguyễn Văn A",
     title: "Giáo sư hướng dẫn",
     organization: "Học viện Công nghệ Bưu chính Viễn thông (PTIT)",
