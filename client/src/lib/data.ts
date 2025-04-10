@@ -25,7 +25,7 @@ export const experienceData = [
       "Điều chỉnh các mô hình AI để triển khai trên máy chủ headless.",
       "Nghiên cứu và áp dụng các kỹ thuật tối ưu hóa cho mô hình AI."
     ],
-    logoUrl: "",
+    logoUrl: "/images/organizations/physcode-logo.svg",
     websiteUrl: "",
     description: "Physcode là công ty chuyên về phát triển thuật toán AI và xử lý hình ảnh, tập trung vào các ứng dụng công nghệ tiên tiến trong lĩnh vực ảnh kỹ thuật số."
   },
@@ -39,7 +39,7 @@ export const experienceData = [
       "Phát triển ứng dụng nhắn tin Flutter thông qua thiết bị IoT sử dụng Bluetooth.",
       "Xử lý dữ liệu hàng hải được truyền qua IoT vệ tinh."
     ],
-    logoUrl: "",
+    logoUrl: "/images/organizations/osb-logo.svg",
     websiteUrl: "",
     description: "OSB Group chuyên về phát triển hệ thống thông tin hàng hải qua vệ tinh, kết hợp công nghệ IoT và phần mềm mobile để cung cấp giải pháp theo dõi và liên lạc cho lĩnh vực hàng hải."
   },
@@ -63,7 +63,7 @@ export const experienceData = [
       "Nghiên cứu và thực nghiệm với các mô hình Deep Learning cho hệ thống 5G MIMO, tập trung vào bộ giải mã tín hiệu dựa trên Deep Learning.",
       "Đánh giá hiệu suất của các mô hình Deep Learning trong các điều kiện khác nhau, bao gồm hệ thống ADC độ phân giải thấp."
     ],
-    logoUrl: "",
+    logoUrl: "/images/organizations/usn-logo.svg",
     websiteUrl: "https://www.usn.no/english/",
     description: "Đại học Nam-Đông Na Uy (USN) là một trong những trường đại học nhà nước lớn nhất tại Na Uy, nổi tiếng với các chương trình nghiên cứu và đào tạo về kỹ thuật, công nghệ và khoa học ứng dụng."
   },
