@@ -17,7 +17,7 @@ export default function Projects() {
             <div className="absolute bottom-0 left-0 right-0 mx-auto w-1/4 h-1 bg-[#007ACC]"></div>
           </span>
         </motion.h2>
-        
+
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projectsData.map((project, index) => (
             <motion.div 
@@ -43,7 +43,7 @@ export default function Projects() {
                   </div>
                 </div>
               )}
-              
+
               <div className="p-6">
                 <div className="flex justify-between items-start mb-3">
                   <div>
@@ -58,11 +58,11 @@ export default function Projects() {
                     />
                   )}
                 </div>
-                
+
                 <p className="text-sm text-gray-700 mb-3">
                   {project.description}
                 </p>
-                
+
                 {project.partnerDescription && (
                   <div className="mb-3 bg-[#E5E5E5]/30 p-2 rounded text-xs text-gray-700 italic">
                     <p>{project.partnerDescription}</p>
@@ -78,7 +78,7 @@ export default function Projects() {
                     )}
                   </div>
                 )}
-                
+
                 <div className="flex flex-wrap gap-2">
                   {project.technologies.map((tech, i) => (
                     <span key={i} className="text-xs bg-[#E5E5E5]/40 px-2 py-1 rounded-full">{tech}</span>

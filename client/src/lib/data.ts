@@ -170,7 +170,7 @@ export const publicationsData = [
     url: "https://ieeexplore.ieee.org"
   },
   {
-    title: "Hậu, B. V., Tuấn Anh Phạm, Minh, H. T., & Tân, N. T. (2024). Hệ Thống Nhận Dạng Bệnh Cây Trồng Hiệu Quả Ứng Dụng Trong Nông Nghiệp Thông Minh.",
+    title: "Hệ Thống Nhận Dạng Bệnh Cây Trồng Hiệu Quả Ứng Dụng Trong Nông Nghiệp Thông Minh. T., & Tân, N. T. (2024). Hệ Thống Nhận Dạng Bệnh Cây Trồng Hiệu Quả Ứng Dụng Trong Nông Nghiệp Thông Minh.",
     journal: "",
     year: "2024",
     imageUrl: "/images/publications/research-paper.svg",
@@ -210,7 +210,7 @@ export const publicationsData = [
     url: "https://www.mendel-journal.org"
   },
   {
-    title: "Improving performance of Deep-Learning MIMO Detector in Low-Resolution ADC systems",
+    title: "Cải thiện hiệu suất của Bộ dò tín hiệu MIMO Deep-Learning trong các hệ thống ADC độ phân giải thấp",
     journal: "PIMRC",
     year: "2022",
     imageUrl: "/images/publications/research-paper.svg",
@@ -220,7 +220,7 @@ export const publicationsData = [
     url: "https://ieeexplore.ieee.org"
   },
   {
-    title: "Deep Learning Detector For Large-Scale MIMO Systems with Low-Resolution ADCs",
+    title: "Bộ Dò Tín Hiệu Deep Learning Cho Hệ Thống MIMO Quy Mô Lớn Với ADC Độ Phân Giải Thấp",
     journal: "NICS",
     year: "2022",
     imageUrl: "/images/publications/research-paper.svg",

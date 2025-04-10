@@ -99,7 +99,7 @@ export default function Publications() {
           
           <div>
             <div className="flex items-center mb-6">
-              <h3 className="text-xl font-semibold text-[#007ACC]">Awards & Certifications</h3>
+              <h3 className="text-xl font-semibold text-[#007ACC]">Giải Thưởng & Chứng Chỉ</h3>
               <div className="flex-grow border-t border-gray-200 ml-4"></div>
             </div>
             

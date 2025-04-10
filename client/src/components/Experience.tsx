@@ -17,11 +17,11 @@ export default function Experience() {
             <div className="absolute bottom-0 left-0 right-0 mx-auto w-1/4 h-1 bg-[#007ACC]"></div>
           </span>
         </motion.h2>
-        
+
         <div className="relative">
           {/* Timeline line */}
           <div className="absolute left-0 md:left-1/2 top-0 bottom-0 w-0.5 bg-[#007ACC]/20 transform md:translate-x-px"></div>
-          
+
           {/* Experience Items */}
           {experienceData.map((experience, index) => (
             <motion.div 
@@ -50,21 +50,21 @@ export default function Experience() {
                             <p className="text-gray-600">{experience.period}</p>
                           </div>
                         </div>
-                        
+
                         <p className="text-sm font-semibold mb-3">{experience.title}</p>
-                        
+
                         {experience.description && (
                           <p className="text-sm text-gray-700 mb-3 italic bg-[#E5E5E5]/30 p-2 rounded">
                             {experience.description}
                           </p>
                         )}
-                        
+
                         <ul className="list-disc pl-5 text-sm text-gray-700 space-y-1">
                           {experience.responsibilities.map((resp, i) => (
                             <li key={i}>{resp}</li>
                           ))}
                         </ul>
-                        
+
                         {experience.websiteUrl && (
                           <div className="mt-3 pt-2 border-t border-gray-100">
                             <a 
@@ -104,21 +104,21 @@ export default function Experience() {
                             <p className="text-gray-600">{experience.period}</p>
                           </div>
                         </div>
-                        
+
                         <p className="text-sm font-semibold mb-3">{experience.title}</p>
-                        
+
                         {experience.description && (
                           <p className="text-sm text-gray-700 mb-3 italic bg-[#E5E5E5]/30 p-2 rounded">
                             {experience.description}
                           </p>
                         )}
-                        
+
                         <ul className="list-disc pl-5 text-sm text-gray-700 space-y-1">
                           {experience.responsibilities.map((resp, i) => (
                             <li key={i}>{resp}</li>
                           ))}
                         </ul>
-                        
+
                         {experience.websiteUrl && (
                           <div className="mt-3 pt-2 border-t border-gray-100">
                             <a 
