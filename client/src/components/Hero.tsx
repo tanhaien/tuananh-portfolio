@@ -22,19 +22,11 @@ export default function Hero() {
             <span className="w-2 h-2 rounded-full bg-[#007ACC] mr-2 animate-pulse"></span>
             Phạm Tuấn Anh
           </motion.div>
-          
+
           <h1 className="text-4xl md:text-5xl font-bold mb-4">
-            <span className="block">Kỹ sư AI</span>
-            <motion.span 
-              className="block mt-2 text-[#007ACC]"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.6 }}
-            >
-              & Nghiên cứu IoT
-            </motion.span>
+            <span className="block">Kỹ sư AI & IoT</span>
           </h1>
-          
+
           <motion.p 
             className="text-xl mb-6 text-gray-600 leading-relaxed"
             initial={{ opacity: 0 }}
@@ -58,7 +50,7 @@ export default function Hero() {
               Hiện đang tìm kiếm cơ hội hợp tác trong các dự án về <strong>EdgeAI</strong>, <strong>Tối ưu hóa mô hình AI</strong> và <strong>Ứng dụng thị giác máy tính</strong> trong công nghiệp và nông nghiệp. Với nền tảng kiến thức sâu rộng và kinh nghiệm thực tế tại <strong>FPT AI Center</strong> và <strong>PTIT</strong>, tôi có thể đóng góp hiệu quả vào các dự án đòi hỏi chuyên môn cao về AI và IoT.
             </p>
           </motion.div>
-          
+
           <motion.div 
             className="flex flex-wrap gap-4"
             initial={{ opacity: 0 }}
@@ -87,7 +79,7 @@ export default function Hero() {
               Dự án nổi bật
             </a>
           </motion.div>
-          
+
           <motion.div 
             className="flex flex-wrap gap-2 mt-6"
             initial={{ opacity: 0 }}
@@ -115,7 +107,7 @@ export default function Hero() {
             </motion.span>
           </motion.div>
         </motion.div>
-        
+
         <motion.div 
           className="md:w-1/2 flex justify-center"
           initial={{ opacity: 0, x: 50 }}
@@ -135,7 +127,7 @@ export default function Hero() {
                 repeatType: "reverse"
               }}
             ></motion.div>
-            
+
             <div className="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white shadow-lg relative bg-gradient-to-br from-[#E5E5E5]/30 to-[#007ACC]/10 flex items-center justify-center">
               <motion.div
                 animate={{ 
@@ -161,7 +153,7 @@ export default function Hero() {
                   ))}
                 </div>
               </motion.div>
-              
+
               <motion.span 
                 className="text-6xl text-[#007ACC]/70 font-bold relative z-10"
                 animate={{ 
@@ -176,7 +168,7 @@ export default function Hero() {
                 TA
               </motion.span>
             </div>
-            
+
             <motion.div 
               className="absolute top-0 -right-4 w-12 h-12 bg-[#007ACC]/20 rounded-full flex items-center justify-center"
               initial={{ scale: 0 }}
@@ -187,7 +179,7 @@ export default function Hero() {
                 <i className="fas fa-brain text-xs"></i>
               </div>
             </motion.div>
-            
+
             <motion.div 
               className="absolute bottom-4 -left-4 w-16 h-16 bg-[#007ACC]/20 rounded-full flex items-center justify-center"
               initial={{ scale: 0 }}
@@ -198,7 +190,7 @@ export default function Hero() {
                 <i className="fas fa-microchip text-lg"></i>
               </div>
             </motion.div>
-            
+
             <motion.div 
               className="absolute -bottom-2 right-10 w-14 h-14 bg-[#007ACC]/20 rounded-full flex items-center justify-center"
               initial={{ scale: 0 }}
@@ -224,7 +216,7 @@ export default function Hero() {
           </div>
         </motion.div>
       </div>
-      
+
       <motion.div 
         className="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center text-gray-400"
         initial={{ opacity: 0, y: -20 }}

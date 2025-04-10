@@ -5,11 +5,11 @@ export const experienceData = [
     period: "September 2024 - Present",
     title: "Associate AI Engineer - FPT Level 3.1N",
     responsibilities: [
-      "EdgeAI Optimization: AI Model Quantization on Smart Car / Automotive",
-      "Deploy, fine-tune and optimize LLM, LVM on Edge: IvyEdge for Smart Car / Automotive",
-      "Develop Computer Vision on Edge: DMS / Monitoring System on Car",
-      "EdgeAI voice-based Assistant for Smart Car / Automotive using ASR/TTS/STT on Edge",
-      "Data Scientist (Softbank Surrogate)"
+      "Tối ưu hóa EdgeAI: Lượng tử hóa mô hình AI trên xe thông minh / ô tô",
+      "Triển khai, tinh chỉnh và tối ưu hóa LLM, LVM trên Edge: IvyEdge cho xe thông minh / ô tô",
+      "Phát triển Computer Vision trên Edge: Hệ thống DMS / Giám sát trên xe",
+      "Trợ lý EdgeAI dựa trên giọng nói cho xe thông minh / ô tô sử dụng ASR/TTS/STT trên Edge",
+      "Nhà khoa học dữ liệu (Softbank Surrogate)"
     ],
     logoUrl: "/images/organizations/fpt-logo.svg",
     websiteUrl: "https://fptsoftware.com",
@@ -20,10 +20,10 @@ export const experienceData = [
     period: "April 2024 - August 2024",
     title: "AI Engineer",
     responsibilities: [
-      "Optimized image processing workflows.",
-      "Developed and optimized rendering algorithms, efficient algorithm design and implementation.",
-      "Adapted AI models for deployment on headless servers.",
-      "Researched and applied optimization techniques for AI models."
+      "Tối ưu hóa quy trình xử lý hình ảnh.",
+      "Phát triển và tối ưu hóa thuật toán rendering, thiết kế và triển khai thuật toán hiệu quả.",
+      "Điều chỉnh các mô hình AI để triển khai trên máy chủ headless.",
+      "Nghiên cứu và áp dụng các kỹ thuật tối ưu hóa cho mô hình AI."
     ],
     logoUrl: "",
     websiteUrl: "",
@@ -34,10 +34,10 @@ export const experienceData = [
     period: "October 2023 - April 2024",
     title: "R&D Engineer",
     responsibilities: [
-      "Design circuits and program IoT products.",
-      "Develop IoT firmware for satellite-maritime information systems.",
-      "Develop Flutter messaging applications via IoT devices using Bluetooth.",
-      "Process maritime data transmitted via satellite IoT."
+      "Thiết kế mạch điện và lập trình các sản phẩm IoT.",
+      "Phát triển firmware IoT cho hệ thống thông tin hàng hải qua vệ tinh.",
+      "Phát triển ứng dụng nhắn tin Flutter thông qua thiết bị IoT sử dụng Bluetooth.",
+      "Xử lý dữ liệu hàng hải được truyền qua IoT vệ tinh."
     ],
     logoUrl: "",
     websiteUrl: "",
@@ -48,8 +48,8 @@ export const experienceData = [
     period: "April 2020 - Present",
     title: "Research Assistant",
     responsibilities: [
-      "Research, develop, and publish research on AI, Computer Vision for IoT Devices, Edge Networks/IoT Networks.",
-      "Experiment & develop AI based on low-cost IoT products such as Face Recognition, Object Detection on RaspBerry Pi."
+      "Nghiên cứu, phát triển và xuất bản nghiên cứu về AI, Thị giác máy tính cho thiết bị IoT, Mạng Edge/Mạng IoT.",
+      "Thực nghiệm & phát triển AI dựa trên các sản phẩm IoT chi phí thấp như Nhận dạng khuôn mặt, Phát hiện đối tượng trên RaspBerry Pi."
     ],
     logoUrl: "/images/organizations/ptit-logo.svg",
     websiteUrl: "https://portal.ptit.edu.vn/",
@@ -60,8 +60,8 @@ export const experienceData = [
     period: "January 2022 - October 2022",
     title: "Research Assistant",
     responsibilities: [
-      "Researched and experimented with Deep Learning models for 5G MIMO systems, focusing on Deep Learning-based signal decoders.",
-      "Evaluated the performance of Deep Learning models under various conditions, including low-resolution ADC systems."
+      "Nghiên cứu và thực nghiệm với các mô hình Deep Learning cho hệ thống 5G MIMO, tập trung vào bộ giải mã tín hiệu dựa trên Deep Learning.",
+      "Đánh giá hiệu suất của các mô hình Deep Learning trong các điều kiện khác nhau, bao gồm hệ thống ADC độ phân giải thấp."
     ],
     logoUrl: "",
     websiteUrl: "https://www.usn.no/english/",
@@ -72,8 +72,8 @@ export const experienceData = [
     period: "April 2021 - October 2021",
     title: "AI Intern",
     responsibilities: [
-      "Research on Computer Vision models",
-      "Develop API using AI model in production."
+      "Nghiên cứu về các mô hình Thị giác máy tính",
+      "Phát triển API sử dụng mô hình AI trong sản xuất."
     ],
     logoUrl: "",
     websiteUrl: "https://vccorp.vn/",
@@ -87,8 +87,8 @@ export const projectsData = [
     title: "Renesas MLOps",
     organization: "FPT AIC",
     year: "2024",
-    description: "AI Engineer role focusing on Model Quantization & Embedded on Board solutions for Renesas.",
-    technologies: ["Edge AI", "Model Quantization", "MLOps"],
+    description: "Vai trò Kỹ sư AI tập trung vào Lượng tử hóa Mô hình & Giải pháp nhúng trên Bo mạch cho Renesas.",
+    technologies: ["AI biên", "Lượng tử hóa mô hình", "MLOps"],
     icon: "fa-microchip",
     imageUrl: "/images/projects/ai-edge.svg",
     partnerLogo: "/images/organizations/fpt-logo.svg",
@@ -99,8 +99,8 @@ export const projectsData = [
     title: "IvyEdge",
     organization: "FPT AIC, EdgeAI Team Product",
     year: "2024",
-    description: "Personal AI Agent Assistant embedded on smart cars, providing intelligent assistance through edge AI technology.",
-    technologies: ["AI Agent", "Edge Computing", "Smart Car"],
+    description: "Trợ lý AI Agent cá nhân được nhúng trên xe thông minh, cung cấp hỗ trợ thông minh thông qua công nghệ AI biên.",
+    technologies: ["AI Agent", "Điện toán biên", "Xe thông minh"],
     icon: "fa-car",
     imageUrl: "/images/projects/ai-edge.svg",
     partnerLogo: "/images/organizations/fpt-logo.svg",
@@ -111,8 +111,8 @@ export const projectsData = [
     title: "SoftBank CFD Surrogate",
     organization: "FPT AIC",
     year: "2024",
-    description: "Team Lead for research and development of Physical AI models, working on Computational Fluid Dynamics surrogate models.",
-    technologies: ["Data Science", "Physical AI", "Team Lead"],
+    description: "Trưởng nhóm nghiên cứu và phát triển các mô hình AI vật lý, làm việc trên các mô hình thay thế Động lực học chất lỏng tính toán.",
+    technologies: ["Khoa học dữ liệu", "AI vật lý", "Trưởng nhóm"],
     icon: "fa-chart-line",
     imageUrl: "/images/projects/ai-edge.svg",
     partnerLogo: "/images/organizations/softbank-logo.svg",
@@ -123,8 +123,8 @@ export const projectsData = [
     title: "Facial Recognition for Edge Devices",
     organization: "FPT AIC",
     year: "2024",
-    description: "Researched and evaluated the performance of RetinaFace with other facial recognition methods for IoT systems.",
-    technologies: ["Computer Vision", "Facial Recognition", "IoT"],
+    description: "Nghiên cứu và đánh giá hiệu suất của RetinaFace với các phương pháp nhận dạng khuôn mặt khác cho hệ thống IoT.",
+    technologies: ["Thị giác máy tính", "Nhận dạng khuôn mặt", "IoT"],
     icon: "fa-id-card",
     imageUrl: "/images/projects/facial-recognition.svg",
     partnerLogo: "/images/organizations/fpt-logo.svg",
@@ -135,8 +135,8 @@ export const projectsData = [
     title: "Plant Disease Detection on Edge Devices",
     organization: "PTIT - ASEAN IVO Project",
     year: "2023",
-    description: "Optimized Lightweight MobileNetV3 model on Raspberry Pi for plant disease detection based on Deep Convolutional Neural Networks.",
-    technologies: ["DCNN", "Edge Optimization", "Agriculture"],
+    description: "Tối ưu hóa mô hình nhẹ MobileNetV3 trên Raspberry Pi để phát hiện bệnh cây trồng dựa trên Mạng nơ-ron tích chập sâu.",
+    technologies: ["DCNN", "Tối ưu hóa biên", "Nông nghiệp"],
     icon: "fa-leaf",
     imageUrl: "/images/projects/plant-disease.svg",
     partnerLogo: "/images/organizations/ptit-logo.svg",
@@ -147,8 +147,8 @@ export const projectsData = [
     title: "Solar Energy Forecasting",
     organization: "PTIT",
     year: "2022",
-    description: "Developed a smart IoT device capable of self-sustaining operation using TCN-GRU to analyze time series data and optimize solar energy.",
-    technologies: ["Time Series", "Smart IoT", "Energy Optimization"],
+    description: "Phát triển thiết bị IoT thông minh có khả năng hoạt động tự duy trì sử dụng TCN-GRU để phân tích dữ liệu chuỗi thời gian và tối ưu hóa năng lượng mặt trời.",
+    technologies: ["Chuỗi thời gian", "IoT thông minh", "Tối ưu hóa năng lượng"],
     icon: "fa-solar-panel",
     imageUrl: "/images/projects/solar-energy.svg",
     partnerLogo: "/images/organizations/ptit-logo.svg",
@@ -170,7 +170,7 @@ export const publicationsData = [
     url: "https://ieeexplore.ieee.org"
   },
   {
-    title: "Hệ Thống Nhận Dạng Bệnh Cây Trồng Hiệu Quả Ứng Dụng Trong Nông Nghiệp Thông Minh. T., & Tân, N. T. (2024). Hệ Thống Nhận Dạng Bệnh Cây Trồng Hiệu Quả Ứng Dụng Trong Nông Nghiệp Thông Minh.",
+    title: "Hệ Thống Nhận Dạng Bệnh Cây Trồng Hiệu Quả Ứng Dụng Trong Nông Nghiệp Thông Minh.",
     journal: "",
     year: "2024",
     imageUrl: "/images/publications/research-paper.svg",
