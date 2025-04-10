@@ -299,6 +299,16 @@ export const collaboratorsData = [
     publications: 2
   },
   {
+    name: "TS. Khoa NGUYEN",
+    title: "Cố vấn kỹ thuật AI",
+    organization: "FPT AI Center & VINAI Research",
+    description: "Chuyên gia về AI và Deep Learning với nhiều năm kinh nghiệm trong lĩnh vực học máy và triển khai các mô hình AI trong sản xuất. Cố vấn cho các dự án EdgeAI và tối ưu hóa mô hình.",
+    imageUrl: "",
+    email: "khoanguyen@fptsoftware.com",
+    googleScholar: "https://scholar.google.com/citations?user=KhoaNguyen",
+    publications: 5
+  },
+  {
     name: "TS. Phạm Văn C",
     title: "Cố vấn kỹ thuật",
     organization: "FPT AI Center",
