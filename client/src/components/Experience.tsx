@@ -13,7 +13,7 @@ export default function Experience() {
           viewport={{ once: true }}
         >
           <span className="relative inline-block">
-            Work Experience
+            Kinh Nghiệm Làm Việc
             <div className="absolute bottom-0 left-0 right-0 mx-auto w-1/4 h-1 bg-[#007ACC]"></div>
           </span>
         </motion.h2>

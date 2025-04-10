@@ -13,7 +13,7 @@ export default function Projects() {
           viewport={{ once: true }}
         >
           <span className="relative inline-block">
-            Featured Projects
+            Dự Án Nổi Bật
             <div className="absolute bottom-0 left-0 right-0 mx-auto w-1/4 h-1 bg-[#007ACC]"></div>
           </span>
         </motion.h2>
