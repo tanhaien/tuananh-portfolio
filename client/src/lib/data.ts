@@ -84,6 +84,18 @@ export const experienceData = [
 // Projects Data
 export const projectsData = [
   {
+    title: "Zero-Proxy B2B Data & MCP Actor Suite",
+    organization: "Independent Product · Apify Store",
+    year: "2026",
+    description: "Hệ sinh thái 5 microservice Python bất đồng bộ (không cần proxy, chi phí tính toán ~$0.09/1.000 dòng) kết nối trực tiếp kho dữ liệu chính phủ Mỹ/EU (CMS NPPES + Medicare Care Compare, SAM.gov, USAspending, Grants.gov, SEC EDGAR Form D/8-K, EU VIES, GLEIF) phục vụ AI Agents (MCP) và automation n8n/CRM.",
+    technologies: ["Python Async", "Apify Actors", "MCP Server", "n8n", "Official APIs"],
+    icon: "fa-server",
+    imageUrl: "/images/projects/ai-edge.svg",
+    partnerLogo: "",
+    partnerUrl: "https://github.com/tanhaien/apify-b2b-data-mcp-suite",
+    partnerDescription: "Đã phát hành công khai 5 Pay-Per-Event Actors và 5 trang Task mẫu chuẩn SEO trên Apify Store (unfeigned_caracal). Xem kiến trúc hệ thống, benchmark và hướng dẫn tích hợp n8n/MCP trên GitHub."
+  },
+  {
     title: "Renesas MLOps",
     organization: "FPT AIC",
     year: "2024",
