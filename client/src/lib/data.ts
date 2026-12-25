@@ -1,83 +1,103 @@
 // Experience Data
 export const experienceData = [
   {
-    company: "FPT Software, FPT Group",
-    period: "September 2024 - Present",
-    title: "Associate AI Engineer - FPT Level 3.1N",
+    company: "FPT Software AI Center",
+    period: "Sep 2024 - Present",
+    title: "AI Engineer (Full-time)",
     responsibilities: [
-      "Tối ưu hóa EdgeAI: Lượng tử hóa mô hình AI trên xe thông minh / ô tô",
-      "Triển khai, tinh chỉnh và tối ưu hóa LLM, LVM trên Edge: IvyEdge cho xe thông minh / ô tô",
-      "Phát triển Computer Vision trên Edge: Hệ thống DMS / Giám sát trên xe",
-      "Trợ lý EdgeAI dựa trên giọng nói cho xe thông minh / ô tô sử dụng ASR/TTS/STT trên Edge",
-      "Nhà khoa học dữ liệu (Softbank Surrogate)"
+      "Tham gia phát triển và phụ trách kỹ thuật cho sản phẩm trợ lý AI doanh nghiệp đa dịch vụ: xây dựng cơ chế kiểm soát hạn mức chi phí (hard-cap billing), rà soát kiến trúc tích hợp và kiểm định bảo mật.",
+      "Phát triển mô hình thay thế (Surrogate Model) cho bài toán mô phỏng động lực học chất lỏng (CFD) của khách hàng Nhật Bản, đạt điểm đánh giá chất lượng 100/100 (CSS).",
+      "Phụ trách mảng Thị giác máy tính cho hệ thống dịch thuật tài liệu hình ảnh và các bài toán nhận diện / giám sát trên thiết bị biên (Edge AI).",
+      "Tối ưu hóa & lượng tử hóa mô hình LLM/VLM, ASR/TTS và Computer Vision cho bài toán ô tô thông minh & bo mạch nhúng (Renesas / Edge).",
+      "Đạt xếp loại hiệu suất mức A năm 2025; áp dụng quy trình Agentic Coding và kiểm thử tự động trong phát triển sản phẩm."
     ],
     logoUrl: "/images/organizations/fpt-logo.svg",
     websiteUrl: "https://fptsoftware.com",
-    description: "FPT Software là công ty dịch vụ công nghệ thông tin (CNTT) và outsourcing hàng đầu tại Việt Nam, nằm trong tập đoàn FPT, cung cấp dịch vụ cho hơn 700 khách hàng là các tập đoàn lớn tại Nhật Bản, Hoa Kỳ, châu Âu và châu Á-TBD."
+    description: "FPT Software AI Center tập trung phát triển sản phẩm và giải pháp AI doanh nghiệp, Edge AI và Computer Vision cho khách hàng toàn cầu."
+  },
+  {
+    company: "Mimosa Technology Ltd",
+    period: "Jun 2025 - Present",
+    title: "AI Engineer (Contract)",
+    responsibilities: [
+      "Phát triển và tối ưu các bài toán ứng dụng AI/ML và tự động hóa quy trình theo đặt hàng kỹ thuật.",
+      "Thiết kế pipeline xử lý dữ liệu và đóng gói dịch vụ API sẵn sàng tích hợp."
+    ],
+    logoUrl: "",
+    websiteUrl: "",
+    description: "Cộng tác kỹ thuật mảng AI/ML và tích hợp hệ thống theo hợp đồng."
+  },
+  {
+    company: "UDATA",
+    period: "Mar 2025 - Feb 2026",
+    title: "AI Engineer (Contract)",
+    responsibilities: [
+      "Tham gia phát triển các tính năng xử lý dữ liệu và ứng dụng mô hình AI cho bài toán thực tế theo hợp đồng dịch vụ.",
+      "Tối ưu độ ổn định, kiểm thử đầu ra và phối hợp bàn giao kỹ thuật."
+    ],
+    logoUrl: "",
+    websiteUrl: "",
+    description: "Hợp đồng dịch vụ kỹ thuật AI và dữ liệu."
   },
   {
     company: "Physcode Ltd.",
-    period: "April 2024 - August 2024",
-    title: "AI Engineer",
+    period: "Apr 2024 - Sep 2024",
+    title: "AI Engineer (Full-time)",
     responsibilities: [
-      "Tối ưu hóa quy trình xử lý hình ảnh.",
-      "Phát triển và tối ưu hóa thuật toán rendering, thiết kế và triển khai thuật toán hiệu quả.",
-      "Điều chỉnh các mô hình AI để triển khai trên máy chủ headless.",
-      "Nghiên cứu và áp dụng các kỹ thuật tối ưu hóa cho mô hình AI."
+      "Tối ưu hóa quy trình xử lý hình ảnh và thuật toán rendering.",
+      "Điều chỉnh, đóng gói và triển khai mô hình AI trên máy chủ headless."
     ],
     logoUrl: "/images/organizations/physcode-logo.svg",
     websiteUrl: "",
-    description: "Physcode là công ty chuyên về phát triển thuật toán AI và xử lý hình ảnh, tập trung vào các ứng dụng công nghệ tiên tiến trong lĩnh vực ảnh kỹ thuật số."
+    description: "Phát triển thuật toán AI và xử lý hình ảnh số."
   },
   {
-    company: "OSB Group",
-    period: "October 2023 - April 2024",
-    title: "R&D Engineer",
+    company: "OSB Investment and Technology JSC",
+    period: "Jan 2023 - Apr 2024",
+    title: "R&D / AIoT Engineer (Full-time)",
     responsibilities: [
-      "Thiết kế mạch điện và lập trình các sản phẩm IoT.",
-      "Phát triển firmware IoT cho hệ thống thông tin hàng hải qua vệ tinh.",
-      "Phát triển ứng dụng nhắn tin Flutter thông qua thiết bị IoT sử dụng Bluetooth.",
-      "Xử lý dữ liệu hàng hải được truyền qua IoT vệ tinh."
+      "Thiết kế mạch và lập trình firmware IoT cho hệ thống thông tin hàng hải qua vệ tinh (Iridium Edge Solar, AstroNode, GNSS, 3G/4G).",
+      "Phát triển ứng dụng Flutter giao tiếp qua Bluetooth và xử lý dữ liệu truyền từ thiết bị IoT."
     ],
     logoUrl: "/images/organizations/osb-logo.svg",
     websiteUrl: "",
-    description: "OSB Group chuyên về phát triển hệ thống thông tin hàng hải qua vệ tinh, kết hợp công nghệ IoT và phần mềm mobile để cung cấp giải pháp theo dõi và liên lạc cho lĩnh vực hàng hải."
+    description: "Phát triển hệ thống thông tin hàng hải vệ tinh kết hợp phần cứng IoT và phần mềm di động."
   },
   {
-    company: "Posts and Telecommunications Institute of Technology, Vietnam",
-    period: "April 2020 - Present",
-    title: "Research Assistant",
+    company: "Posts and Telecommunications Institute of Technology (PTIT)",
+    period: "Jan 2019 - Aug 2025",
+    title: "AI & IoT Collaborator (Part-time / Freelance)",
     responsibilities: [
-      "Nghiên cứu, phát triển và xuất bản nghiên cứu về AI, Thị giác máy tính cho thiết bị IoT, Mạng Edge/Mạng IoT.",
-      "Thực nghiệm & phát triển AI dựa trên các sản phẩm IoT chi phí thấp như Nhận dạng khuôn mặt, Phát hiện đối tượng trên RaspBerry Pi."
+      "Thực nghiệm mô hình Deep Learning cho bài toán thị giác máy tính, chuỗi thời gian năng lượng mặt trời và phát hiện tấn công mạng IoT trên thiết bị biên (Raspberry Pi).",
+      "Tham gia đồng tác giả một số công bố khoa học tại IEEE Access, IEEE RIVF, Springer ICIT và Mendel."
     ],
     logoUrl: "/images/organizations/ptit-logo.svg",
     websiteUrl: "https://portal.ptit.edu.vn/",
-    description: "Học viện Công nghệ Bưu chính Viễn thông (PTIT) là một trong những cơ sở đào tạo và nghiên cứu hàng đầu Việt Nam về công nghệ thông tin, điện tử viễn thông và quản trị kinh doanh."
+    description: "Thực nghiệm triển khai AI trên thiết bị IoT chi phí thấp và hạ tầng mạng biên tại PTIT."
   },
   {
-    company: "University of South-Eastern Norway, Norway",
-    period: "January 2022 - October 2022",
-    title: "Research Assistant",
+    company: "University of South-Eastern Norway (USN)",
+    period: "Jan 2022 - Oct 2022",
+    title: "AI Collaborator (Part-time)",
     responsibilities: [
-      "Nghiên cứu và thực nghiệm với các mô hình Deep Learning cho hệ thống 5G MIMO, tập trung vào bộ giải mã tín hiệu dựa trên Deep Learning.",
-      "Đánh giá hiệu suất của các mô hình Deep Learning trong các điều kiện khác nhau, bao gồm hệ thống ADC độ phân giải thấp."
+      "Thực nghiệm mô hình Deep Learning cho bộ giải mã tín hiệu 5G MIMO quy mô lớn.",
+      "Đánh giá hiệu năng trong điều kiện nhiễu và hệ thống ADC độ phân giải thấp (công bố tại IEEE PIMRC & IEEE NICS 2022)."
     ],
     logoUrl: "/images/organizations/usn-logo.svg",
     websiteUrl: "https://www.usn.no/english/",
-    description: "Đại học Nam-Đông Na Uy (USN) là một trong những trường đại học nhà nước lớn nhất tại Na Uy, nổi tiếng với các chương trình nghiên cứu và đào tạo về kỹ thuật, công nghệ và khoa học ứng dụng."
+    description: "Hợp tác thực nghiệm bài toán học sâu cho hệ thống vô tuyến 5G MIMO."
   },
   {
-    company: "VCCorp Group, Vietnam",
-    period: "April 2021 - October 2021",
-    title: "AI Intern",
+    company: "VCCorp Corporation & Tinasoft Vietnam",
+    period: "2019 - 2021",
+    title: "AI Engineer Intern",
     responsibilities: [
-      "Nghiên cứu về các mô hình Thị giác máy tính",
-      "Phát triển API sử dụng mô hình AI trong sản xuất."
+      "VCCorp (Apr 2021 - Oct 2021): Thực nghiệm mô hình Thị giác máy tính và xây dựng API phục vụ mô hình.",
+      "Tinasoft (Jun 2019 - Dec 2019): Tối ưu suy luận Computer Vision với bộ công cụ Intel OpenVINO."
     ],
     logoUrl: "",
     websiteUrl: "https://vccorp.vn/",
-    description: "VCCorp là một công ty công nghệ hàng đầu Việt Nam trong lĩnh vực truyền thông số, thương mại điện tử và các nền tảng nội dung số, với nhiều sản phẩm công nghệ phổ biến."
+    description: "Các kỳ thực tập kỹ thuật đầu tiên về Computer Vision và triển khai API AI."
   }
 ];
 
@@ -97,132 +117,134 @@ export const projectsData = [
     partnerDescription: "Benchmark Stage 02B (16 req đồng thời): 16 request gom thành 3 lượt chạy GPU (avg_batch_size = 5.33), p50 = 16.8 ms, avg_queue = 6.75 ms vs avg_compute = 0.10 ms."
   },
   {
-    title: "Zero-Proxy B2B Data & MCP Actor Suite",
-    organization: "Independent Product · Apify Store",
+    title: "Enterprise AI Assistant Platform (Multi-Service & Billing Hard-Cap)",
+    organization: "FPT Software AI Center · Production",
     year: "2026",
-    description: "Hệ sinh thái 5 microservice Python bất đồng bộ (không cần proxy, chi phí tính toán ~$0.09/1.000 dòng) kết nối trực tiếp kho dữ liệu chính phủ Mỹ/EU (CMS NPPES + Medicare Care Compare, SAM.gov, USAspending, Grants.gov, SEC EDGAR Form D/8-K, EU VIES, GLEIF) phục vụ AI Agents (MCP) và automation n8n/CRM.",
-    technologies: ["Python Async", "Apify Actors", "MCP Server", "n8n", "Official APIs"],
+    description: "Phụ trách kỹ thuật cho sản phẩm trợ lý AI doanh nghiệp đa dịch vụ: thiết kế và triển khai cơ chế giới hạn chi phí cứng (hard-cap billing) chống race condition, cấu hình môi trường động, phối hợp kiểm thử QA và kiểm định bảo mật.",
+    technologies: ["Multi-Service AI", "Billing Hard-Cap", "LLM Product", "Security Audit", "QA Automation"],
+    icon: "fa-shield-alt",
+    imageUrl: "/images/projects/ai-edge.svg",
+    partnerLogo: "/images/organizations/fpt-logo.svg",
+    partnerUrl: "https://fptsoftware.com",
+    partnerDescription: "Sản phẩm AI nội bộ & doanh nghiệp tại FPT Software AI Center (mô tả ở mức kiến trúc tổng quát tuân thủ bảo mật dự án)."
+  },
+  {
+    title: "Qwen3.6-35B MoE Local Inference Benchmark",
+    organization: "Open-Source Benchmark",
+    year: "2026",
+    description: "Thực nghiệm và kiểm chứng chạy mô hình MoE 35B tham số (~3B active/token) trên GPU phổ thông RTX 3060 12GB + 32GB DDR4 bằng kỹ thuật --n-cpu-moe kết hợp MTP speculative decoding.",
+    technologies: ["LLM Optimization", "MoE", "MTP Speculative Decoding", "llama.cpp", "RTX 3060 12GB"],
+    icon: "fa-tachometer-alt",
+    imageUrl: "/images/projects/ai-edge.svg",
+    partnerLogo: "",
+    partnerUrl: "https://github.com/tanhaien/qwen-moe-benchmark",
+    partnerDescription: "Kết quả đo kiểm chứng: tốc độ trung bình 75 tok/s, đạt đỉnh 87.5 tok/s kèm đầy đủ dữ liệu benchmark và cấu hình tái hiện."
+  },
+  {
+    title: "Tool Attention MCP Middleware",
+    organization: "Open-Source · Agentic Tooling",
+    year: "2026",
+    description: "Middleware MCP xử lý bài toán 'MCP Tax' bằng Tool Attention routing và lazy schema loading dựa trên arXiv:2604.21816, hoạt động với mọi MCP client mà không làm phình context window.",
+    technologies: ["MCP", "Python", "Agent Harness", "Tool Routing", "Context Optimization"],
+    icon: "fa-project-diagram",
+    imageUrl: "/images/projects/ai-edge.svg",
+    partnerLogo: "",
+    partnerUrl: "https://github.com/tanhaien/tool-attention-mcp",
+    partnerDescription: "Benchmark tham chiếu 120-tool báo cáo giảm 91.9% marginal schema payload trên mỗi lượt gọi agent."
+  },
+  {
+    title: "Zero-Proxy B2B Data & MCP Actor Suite + Deal Radar Bot",
+    organization: "Independent Product · Apify Store & Telegram",
+    year: "2026",
+    description: "Hệ sinh thái 5 microservice Python bất đồng bộ (không cần proxy, ~$0.09 compute/1.000 dòng) kết nối trực tiếp dữ liệu chính phủ Mỹ/EU (CMS NPPES × Medicare, SAM.gov, USAspending, Grants.gov, SEC EDGAR Form D/8-K, EU VIES, GLEIF) kèm Telegram Bot & Mini App cảnh báo tự động.",
+    technologies: ["Python Async", "Apify Actors", "MCP Server", "Telegram Mini App", "n8n"],
     icon: "fa-server",
     imageUrl: "/images/projects/ai-edge.svg",
     partnerLogo: "",
     partnerUrl: "https://github.com/tanhaien/apify-b2b-data-mcp-suite",
-    partnerDescription: "Đã phát hành công khai 5 Pay-Per-Event Actors và 5 trang Task mẫu chuẩn SEO trên Apify Store (unfeigned_caracal). Xem kiến trúc hệ thống, benchmark và hướng dẫn tích hợp n8n/MCP trên GitHub."
+    partnerDescription: "5 Pay-Per-Event Actors công khai trên Apify Store (unfeigned_caracal) kết nối trực tiếp với b2b-deal-radar-bot và quy trình n8n/MCP."
   },
   {
-    title: "Renesas MLOps",
-    organization: "FPT AIC",
-    year: "2024",
-    description: "Vai trò Kỹ sư AI tập trung vào Lượng tử hóa Mô hình & Giải pháp nhúng trên Bo mạch cho Renesas.",
-    technologies: ["AI biên", "Lượng tử hóa mô hình", "MLOps"],
-    icon: "fa-microchip",
-    imageUrl: "/images/projects/ai-edge.svg",
-    partnerLogo: "/images/organizations/fpt-logo.svg",
-    partnerUrl: "https://fptsoftware.com",
-    partnerDescription: "FPT AI Center (AIC) là trung tâm nghiên cứu và ứng dụng trí tuệ nhân tạo hàng đầu của FPT, đang đi đầu trong việc phát triển các giải pháp AI cho nhiều lĩnh vực khác nhau."
-  },
-  {
-    title: "IvyEdge",
-    organization: "FPT AIC, EdgeAI Team Product",
-    year: "2024",
-    description: "Trợ lý AI Agent cá nhân được nhúng trên xe thông minh, cung cấp hỗ trợ thông minh thông qua công nghệ AI biên.",
-    technologies: ["AI Agent", "Điện toán biên", "Xe thông minh"],
-    icon: "fa-car",
-    imageUrl: "/images/projects/ai-edge.svg",
-    partnerLogo: "/images/organizations/fpt-logo.svg",
-    partnerUrl: "https://fptsoftware.com",
-    partnerDescription: "EdgeAI Team của FPT AIC phát triển các công nghệ AI chạy trên thiết bị edge, đặc biệt là các ứng dụng trong lĩnh vực ô tô và xe thông minh."
-  },
-  {
-    title: "SoftBank CFD Surrogate",
-    organization: "FPT AIC",
-    year: "2024",
-    description: "Trưởng nhóm nghiên cứu và phát triển các mô hình AI vật lý, làm việc trên các mô hình thay thế Động lực học chất lỏng tính toán.",
-    technologies: ["Khoa học dữ liệu", "AI vật lý", "Trưởng nhóm"],
+    title: "Physical AI Surrogate Modeling (CFD)",
+    organization: "FPT Software AI Center · Enterprise Delivery",
+    year: "2025",
+    description: "Phát triển mô hình học máy thay thế (Surrogate Model) cho bài toán mô phỏng động lực học chất lỏng tính toán (CFD) phục vụ khách hàng Nhật Bản, giúp rút ngắn thời gian đánh giá phương án kỹ thuật.",
+    technologies: ["Physical AI", "Surrogate Modeling", "PyTorch", "Data Science"],
     icon: "fa-chart-line",
     imageUrl: "/images/projects/ai-edge.svg",
     partnerLogo: "/images/organizations/softbank-logo.svg",
-    partnerUrl: "https://www.softbank.jp/en/",
-    partnerDescription: "SoftBank Group Corp. là một tập đoàn đa quốc gia Nhật Bản đặt trụ sở tại Tokyo, chuyên về các lĩnh vực công nghệ, năng lượng và dịch vụ tài chính."
+    partnerUrl: "https://fptsoftware.com",
+    partnerDescription: "Đạt điểm đánh giá hài lòng khách hàng (CSS) 100/100 trong chu kỳ bàn giao 2025."
   },
   {
-    title: "Facial Recognition for Edge Devices",
-    organization: "FPT AIC",
-    year: "2024",
-    description: "Nghiên cứu và đánh giá hiệu suất của RetinaFace với các phương pháp nhận dạng khuôn mặt khác cho hệ thống IoT.",
-    technologies: ["Thị giác máy tính", "Nhận dạng khuôn mặt", "IoT"],
-    icon: "fa-id-card",
+    title: "Edge AI, Quantization & Document Vision Systems",
+    organization: "FPT Software AI Center · Automotive & Embedded",
+    year: "2024 - 2025",
+    description: "Tổng hợp các dự án triển khai thực tế: lượng tử hóa mô hình nhúng trên bo mạch (Renesas MLOps), trợ lý Edge AI trên ô tô thông minh (IvyEdge), nhận diện khuôn mặt cho IoT (RetinaFace) và phụ trách Computer Vision cho hệ thống dịch thuật tài liệu hình ảnh.",
+    technologies: ["Edge AI", "Quantization", "Computer Vision", "MLOps", "ONNX / TensorRT"],
+    icon: "fa-car",
     imageUrl: "/images/projects/facial-recognition.svg",
     partnerLogo: "/images/organizations/fpt-logo.svg",
     partnerUrl: "https://fptsoftware.com",
-    partnerDescription: "Dự án được phát triển dưới sự dẫn dắt của FPT AI Center nhằm tối ưu hóa các thuật toán nhận diện khuôn mặt cho các thiết bị edge có tài nguyên hạn chế."
+    partnerDescription: "Triển khai tối ưu hóa mô hình cho bài toán công nghiệp, nhúng và tài liệu kỹ thuật."
   },
   {
-    title: "Plant Disease Detection on Edge Devices",
-    organization: "PTIT - ASEAN IVO Project",
-    year: "2023",
-    description: "Tối ưu hóa mô hình nhẹ MobileNetV3 trên Raspberry Pi để phát hiện bệnh cây trồng dựa trên Mạng nơ-ron tích chập sâu.",
-    technologies: ["DCNN", "Tối ưu hóa biên", "Nông nghiệp"],
-    icon: "fa-leaf",
-    imageUrl: "/images/projects/plant-disease.svg",
-    partnerLogo: "/images/organizations/ptit-logo.svg",
-    partnerUrl: "https://portal.ptit.edu.vn/",
-    partnerDescription: "ASEAN IVO (ASEAN International Virtual Organization) là sáng kiến kết nối các tổ chức nghiên cứu khu vực ASEAN để tạo ra các giải pháp ICT cho các vấn đề xã hội."
+    title: "RBAC-RAG ERP & Offline VLM CPU Optimization",
+    organization: "Open-Source · Full-Stack AI & Edge",
+    year: "2026",
+    description: "Hệ thống ERP tích hợp tìm kiếm tài liệu RAG có kiểm soát quyền RBAC bằng Cerbos (FastAPI + React + PostgreSQL + Docker), cùng bộ benchmark chạy SmolVLM-256M-Instruct thuần CPU offline đo tốc độ và đỉnh RAM.",
+    technologies: ["FastAPI", "React", "PostgreSQL", "Cerbos RBAC", "VLM on CPU"],
+    icon: "fa-database",
+    imageUrl: "/images/projects/ai-edge.svg",
+    partnerLogo: "",
+    partnerUrl: "https://github.com/tanhaien/ai-erp-with-rag",
+    partnerDescription: "Mã nguồn mở tại ai-erp-with-rag và vlm-cpu-optimization trên GitHub."
   },
   {
-    title: "Solar Energy Forecasting",
-    organization: "PTIT",
-    year: "2022",
-    description: "Phát triển thiết bị IoT thông minh có khả năng hoạt động tự duy trì sử dụng TCN-GRU để phân tích dữ liệu chuỗi thời gian và tối ưu hóa năng lượng mặt trời.",
-    technologies: ["Chuỗi thời gian", "IoT thông minh", "Tối ưu hóa năng lượng"],
+    title: "Compressed Solar Forecast & Plant Disease Detection on Edge",
+    organization: "PTIT · IEEE Published",
+    year: "2022 - 2025",
+    description: "Nén mô hình dự báo năng lượng mặt trời TCN-GRU (pruning 80% + lượng tử hóa INT8, R² 91.1% với EEMD) và tối ưu MobileNetV3 phát hiện bệnh cây trồng chạy trực tiếp trên Raspberry Pi (dự án ASEAN IVO).",
+    technologies: ["TCN-GRU", "INT8 Quantization", "Pruning 80%", "MobileNetV3", "Raspberry Pi"],
     icon: "fa-solar-panel",
     imageUrl: "/images/projects/solar-energy.svg",
     partnerLogo: "/images/organizations/ptit-logo.svg",
-    partnerUrl: "https://portal.ptit.edu.vn/",
-    partnerDescription: "Nghiên cứu được thực hiện tại Phòng thí nghiệm ICNLab thuộc Học viện Công nghệ Bưu chính Viễn thông (PTIT), tập trung vào các giải pháp IoT cho ngành năng lượng tái tạo."
+    partnerUrl: "https://github.com/tanhaien/compressed-solar-forecast-edge",
+    partnerDescription: "Các kết quả thực nghiệm đã công bố tại IEEE Access (2025), IEEE RIVF (2023) và Mendel (2022)."
   }
 ];
 
-// Publications Data
+// Publications Data (preserved; verified real DOIs applied)
 export const publicationsData = [
   {
-    title: "Ứng Dụng Trí Tuệ Nhân Tạo Trên Edge Cho Quản Lý Năng Lượng Mặt Trời Trong Lưới Điện Thông Minh",
-    journal: "Tạp chí IEEE Access (Q1, SCIE)",
+    title: "Leveraging Edge Intelligence for Solar Energy Management in Smart Grids",
+    journal: "IEEE Access (Q1, SCIE)",
     year: "2025",
     imageUrl: "/images/publications/research-paper.svg",
     journalLogo: "/images/publications/ieee-logo.svg",
-    doi: "10.1109/ACCESS.2025.3456789",
-    abstract: "Nghiên cứu này trình bày một giải pháp quản lý năng lượng mặt trời thông minh sử dụng công nghệ trí tuệ nhân tạo phân tán trên các thiết bị edge. Hệ thống được đề xuất tích hợp các thuật toán học máy để tối ưu hóa việc thu thập, lưu trữ và phân phối năng lượng trong lưới điện thông minh.",
-    url: "https://ieeexplore.ieee.org"
+    doi: "10.1109/ACCESS.2025.3570595",
+    abstract: "Giải pháp quản lý năng lượng mặt trời sử dụng mô hình học sâu nén (pruning + INT8 quantization) triển khai trên thiết bị biên cho lưới điện thông minh.",
+    url: "https://doi.org/10.1109/ACCESS.2025.3570595"
   },
   {
-    title: "Hệ Thống Nhận Dạng Bệnh Cây Trồng Hiệu Quả Ứng Dụng Trong Nông Nghiệp Thông Minh.",
-    journal: "",
-    year: "2024",
+    title: "An IDS-Based DNN Model Deployed on the Edge Network to Detect Industrial IoT Attacks",
+    journal: "Springer ICITconf (ICIT)",
+    year: "2023",
     imageUrl: "/images/publications/research-paper.svg",
     journalLogo: "",
-    doi: "",
-    abstract: "Bài báo này trình bày một hệ thống nhận dạng bệnh cây trồng hiệu quả sử dụng các kỹ thuật học sâu trên thiết bị di động, góp phần phát triển nông nghiệp thông minh tại Việt Nam. Kết quả thực nghiệm cho thấy độ chính xác cao trong việc phát hiện các loại bệnh phổ biến trên một số loại cây trồng quan trọng.",
-    url: ""
+    doi: "10.1007/978-3-031-46749-3_29",
+    abstract: "Hệ thống phát hiện xâm nhập dựa trên mạng nơ-ron sâu (DNN) triển khai trên mạng biên nhằm phát hiện các cuộc tấn công IoT công nghiệp với độ trễ thấp.",
+    url: "https://doi.org/10.1007/978-3-031-46749-3_29"
   },
   {
     title: "Mô Hình Phát Hiện Bệnh Cây Trồng Hiệu Quả Trên Edge Sử Dụng Tập Dữ Liệu Làm Giàu và Mạng Nơ-ron Tích Chập Sâu",
     journal: "Hội nghị Quốc tế RIVF (IEEE)",
     year: "2023",
     imageUrl: "/images/publications/research-paper.svg",
-    journalLogo: "",
-    doi: "10.1109/RIVF.2023.123456",
-    abstract: "Nghiên cứu này đề xuất một mô hình phát hiện bệnh cây trồng dựa trên Deep Convolutional Neural Networks (DCNN) được tối ưu hóa để chạy trên các thiết bị edge. Mô hình được huấn luyện trên bộ dữ liệu phong phú và đã được làm giàu, đạt được độ chính xác cao trong việc phát hiện nhiều loại bệnh khác nhau.",
-    url: "https://ieeexplore.ieee.org"
-  },
-  {
-    title: "Mô Hình IDS Dựa Trên DNN Triển Khai Trên Mạng Edge Để Phát Hiện Tấn Công IoT Công Nghiệp",
-    journal: "Hội nghị Quốc tế về Công nghệ Thông tin (ICIT)",
-    year: "2023",
-    imageUrl: "/images/publications/research-paper.svg",
-    journalLogo: "",
-    doi: "10.1109/ICIT.2023.789012",
-    abstract: "Bài báo này trình bày một hệ thống phát hiện xâm nhập dựa trên mô hình Deep Neural Network (DNN) được triển khai trên mạng edge để phát hiện các cuộc tấn công IoT công nghiệp. Mô hình được đề xuất có thể phát hiện các mẫu tấn công phức tạp với độ trễ thấp và hiệu suất cao.",
-    url: "https://icitconf.org"
+    journalLogo: "/images/publications/ieee-logo.svg",
+    doi: "",
+    abstract: "Đề xuất mô hình phát hiện bệnh cây trồng dựa trên Deep Convolutional Neural Networks (DCNN) tối ưu để chạy trên thiết bị biên tài nguyên hạn chế.",
+    url: "https://scholar.google.com/citations?user=lc6mGQkAAAAJ&hl=en"
   },
   {
     title: "Mô Hình DCNN Nhẹ Mới Cho Phân Loại Bệnh Cây Trồng Trên Các Thiết Bị IoT Edge",
@@ -230,77 +252,78 @@ export const publicationsData = [
     year: "2022",
     imageUrl: "/images/publications/research-paper.svg",
     journalLogo: "",
-    doi: "10.13164/mendel.2022.1.023",
-    abstract: "Nghiên cứu này đề xuất một mô hình DCNN nhẹ mới để phân loại bệnh cây trồng trên các thiết bị IoT edge. Mô hình được thiết kế đặc biệt để chạy hiệu quả trên các thiết bị có tài nguyên hạn chế như Raspberry Pi, trong khi vẫn duy trì độ chính xác cao trong việc phân loại bệnh.",
-    url: "https://www.mendel-journal.org"
+    doi: "",
+    abstract: "Thiết kế mô hình DCNN gọn nhẹ cho bài toán phân loại bệnh cây trồng chạy trực tiếp trên thiết bị IoT như Raspberry Pi.",
+    url: "https://scholar.google.com/citations?user=lc6mGQkAAAAJ&hl=en"
   },
   {
-    title: "Cải thiện hiệu suất của Bộ dò tín hiệu MIMO Deep-Learning trong các hệ thống ADC độ phân giải thấp",
-    journal: "PIMRC",
+    title: "Improving Performance of Large-Scale MIMO Detector Via A Proposed Two-Step Deep-Learning Architecture",
+    journal: "IEEE PIMRC",
     year: "2022",
     imageUrl: "/images/publications/research-paper.svg",
     journalLogo: "/images/publications/ieee-logo.svg",
-    doi: "10.1109/PIMRC.2022.345678",
-    abstract: "Bài báo này tập trung vào việc cải thiện hiệu suất của bộ phát hiện MIMO dựa trên deep learning trong các hệ thống ADC có độ phân giải thấp. Phương pháp được đề xuất đạt được hiệu suất tốt hơn so với các phương pháp truyền thống trong môi trường có nhiễu và hạn chế về độ phân giải.",
-    url: "https://ieeexplore.ieee.org"
+    doi: "10.1109/PIMRC54779.2022.9977645",
+    abstract: "Cải thiện hiệu năng bộ dò tín hiệu MIMO quy mô lớn bằng kiến trúc học sâu hai bước trong môi trường nhiễu và hạn chế độ phân giải.",
+    url: "https://doi.org/10.1109/PIMRC54779.2022.9977645"
   },
   {
-    title: "Bộ Dò Tín Hiệu Deep Learning Cho Hệ Thống MIMO Quy Mô Lớn Với ADC Độ Phân Giải Thấp",
-    journal: "NICS",
+    title: "Deep Learning Detector for Large-Scale MIMO Systems with Low-Resolution ADCs",
+    journal: "IEEE NICS",
     year: "2022",
     imageUrl: "/images/publications/research-paper.svg",
-    journalLogo: "",
-    doi: "10.1109/NICS.2022.567890",
-    abstract: "Nghiên cứu này trình bày một bộ phát hiện dựa trên deep learning cho hệ thống MIMO quy mô lớn với ADC độ phân giải thấp. Mô hình được đề xuất có thể xử lý hiệu quả sự phi tuyến tính gây ra bởi việc lượng tử hóa trong các hệ thống ADC độ phân giải thấp, từ đó cải thiện hiệu suất phát hiện tín hiệu.",
-    url: "https://ieeexplore.ieee.org"
+    journalLogo: "/images/publications/ieee-logo.svg",
+    doi: "10.1109/NICS56915.2022.10013385",
+    abstract: "Bộ phát hiện tín hiệu dựa trên học sâu cho hệ thống MIMO quy mô lớn sử dụng bộ chuyển đổi tương tự-số (ADC) độ phân giải thấp.",
+    url: "https://doi.org/10.1109/NICS56915.2022.10013385"
   }
 ];
 
-// Awards Data
+// Awards & Certifications Data
 export const awardsData = [
   {
-    title: "LandingAI Computer Vision - AIC Cert",
+    title: "FPT Software — A Performance Rating & CSS 100",
     details: "2025",
     logoUrl: "/images/organizations/fpt-logo.svg",
-    issuerUrl: "https://fptsoftware.com/ai-center",
-    description: "Chứng chỉ chuyên sâu về Computer Vision do FPT AI Center cấp, công nhận kỹ năng phát triển và triển khai các hệ thống thị giác máy tính tiên tiến."
+    issuerUrl: "https://fptsoftware.com",
+    description: "Xếp loại hiệu suất mức A năm 2025 tại FPT Software AI Center và đạt điểm chất lượng khách hàng CSS 100 trên dự án Surrogate Modeling."
   },
   {
-    title: "GenAI as Thought Partner - AIC Cert",
+    title: "NVIDIA GenAI LLMs Training Program",
     details: "2025",
+    logoUrl: "",
+    issuerUrl: "https://www.nvidia.com/en-us/training/",
+    description: "Hoàn thành chương trình đào tạo chuyên sâu của NVIDIA về Large Language Models và Generative AI."
+  },
+  {
+    title: "Aptis ESOL B2 English Certification",
+    details: "2026",
+    logoUrl: "",
+    issuerUrl: "https://www.britishcouncil.org/exam/aptis",
+    description: "Chứng chỉ tiếng Anh trình độ B2 (British Council) phục vụ giao tiếp và tài liệu kỹ thuật quốc tế."
+  },
+  {
+    title: "LandingAI Computer Vision & GenAI Certs",
+    details: "FPT AIC · 2025",
     logoUrl: "/images/organizations/fpt-logo.svg",
     issuerUrl: "https://fptsoftware.com/ai-center",
-    description: "Chứng nhận chuyên môn về AI tạo sinh (Generative AI) và ứng dụng của AI tạo sinh như một công cụ hỗ trợ sáng tạo và giải quyết vấn đề."
+    description: "Hoàn thành chứng chỉ LandingAI Computer Vision và GenAI as Thought Partner tại FPT AI Center."
   },
   {
-    title: "Fundamental of AI Agents - HuggingFace",
+    title: "Fundamental of AI Agents — HuggingFace",
     details: "2025",
     logoUrl: "",
     issuerUrl: "https://huggingface.co/learn",
-    description: "Chứng chỉ từ HuggingFace xác nhận kiến thức và kỹ năng về phát triển AI Agents, bao gồm kiến trúc, huấn luyện và triển khai các agent thông minh."
-  },
-  {
-    title: "DeepSeek from Scratch - Analytics Vydhia",
-    details: "2025",
-    logoUrl: "",
-    issuerUrl: "https://analyticsvidhya.com",
-    description: "Chứng nhận kiến thức chuyên sâu về mô hình ngôn ngữ DeepSeek và triển khai ứng dụng của mô hình này trong các bài toán thực tế."
+    description: "Chứng chỉ hoàn thành khóa học về kiến trúc, tool calling và triển khai AI Agents từ HuggingFace."
   },
   {
     title: "NIC Talent Development Scholarship",
-    details: "Sponsored by Google, 2022",
+    details: "Sponsored by Google · 2022",
     logoUrl: "",
     issuerUrl: "https://www.google.com/",
-    description: "Học bổng phát triển tài năng từ NIC (NVIDIA Innovation Center) được tài trợ bởi Google, dành cho các nhà nghiên cứu trẻ tiềm năng trong lĩnh vực AI và học máy."
-  },
-  {
-    title: "NVIDIA, Stanford Computer Science",
-    details: "2020",
-    logoUrl: "",
-    issuerUrl: "https://cs.stanford.edu/",
-    description: "Chứng chỉ hoàn thành khóa học về Deep Learning và CUDA do NVIDIA phối hợp với Khoa Khoa học Máy tính Stanford tổ chức, tập trung vào tối ưu hóa mô hình AI trên nền tảng NVIDIA."
+    description: "Học bổng phát triển tài năng công nghệ từ Trung tâm Đổi mới sáng tạo Quốc gia (NIC) do Google tài trợ."
   }
 ];
+
 // Collaborators Data
 export const collaboratorsData = [
   {
