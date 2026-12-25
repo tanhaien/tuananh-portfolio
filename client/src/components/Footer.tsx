@@ -27,12 +27,12 @@ export default function Footer() {
                   TA
                 </div>
                 <div>
-                  <p className="font-medium text-lg">Phạm Tuấn Anh</p>
-                  <p className="text-sm text-gray-300">AI Engineer & IoT Researcher</p>
+                  <p className="font-medium text-lg">ThS. KS. Phạm Tuấn Anh</p>
+                  <p className="text-sm text-gray-300">AI Engineer</p>
                 </div>
               </div>
               <p className="text-sm text-gray-400 leading-relaxed">
-                Developing cutting-edge solutions at the intersection of AI and IoT, specializing in Computer Vision and Edge AI optimization.
+                AI Engineer working on Agentic AI, Edge AI optimization, Computer Vision, and reproducible local AI infrastructure.
               </p>
             </motion.div>
           </div>
@@ -89,14 +89,14 @@ export default function Footer() {
                 Key Skills
               </h3>
               <div className="flex flex-wrap gap-2">
-                <span className="inline-block px-3 py-1 bg-[#007ACC]/20 text-xs rounded-full">EdgeAI</span>
+                <span className="inline-block px-3 py-1 bg-[#007ACC]/20 text-xs rounded-full">Agentic AI</span>
+                <span className="inline-block px-3 py-1 bg-[#007ACC]/20 text-xs rounded-full">MCP</span>
+                <span className="inline-block px-3 py-1 bg-[#007ACC]/20 text-xs rounded-full">NVIDIA Triton</span>
+                <span className="inline-block px-3 py-1 bg-[#007ACC]/20 text-xs rounded-full">ONNX Runtime</span>
+                <span className="inline-block px-3 py-1 bg-[#007ACC]/20 text-xs rounded-full">Edge AI</span>
                 <span className="inline-block px-3 py-1 bg-[#007ACC]/20 text-xs rounded-full">Computer Vision</span>
-                <span className="inline-block px-3 py-1 bg-[#007ACC]/20 text-xs rounded-full">IoT Systems</span>
-                <span className="inline-block px-3 py-1 bg-[#007ACC]/20 text-xs rounded-full">LLM/LVM</span>
-                <span className="inline-block px-3 py-1 bg-[#007ACC]/20 text-xs rounded-full">AI Optimization</span>
-                <span className="inline-block px-3 py-1 bg-[#007ACC]/20 text-xs rounded-full">Model Quantization</span>
-                <span className="inline-block px-3 py-1 bg-[#007ACC]/20 text-xs rounded-full">Deep Learning</span>
-                <span className="inline-block px-3 py-1 bg-[#007ACC]/20 text-xs rounded-full">AI Research</span>
+                <span className="inline-block px-3 py-1 bg-[#007ACC]/20 text-xs rounded-full">Quantization</span>
+                <span className="inline-block px-3 py-1 bg-[#007ACC]/20 text-xs rounded-full">Prometheus / Grafana</span>
               </div>
             </motion.div>
           </div>
