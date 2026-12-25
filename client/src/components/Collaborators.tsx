@@ -13,9 +13,9 @@ export default function Collaborators() {
           viewport={{ once: true }}
           className="text-center mb-12"
         >
-          <h2 className="text-3xl font-bold mb-4">Đồng Nghiệp &amp; Cộng Tác</h2>
+          <h2 className="text-3xl font-bold mb-4">Collaborators</h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
-            Những đồng nghiệp và cộng sự cùng làm việc trong các dự án kỹ thuật AI và thị giác máy tính.
+            Colleagues and collaborators I have worked with on AI engineering and computer vision projects.
           </p>
         </motion.div>
         
@@ -88,7 +88,7 @@ export default function Collaborators() {
                   
                   <div className="flex items-center text-gray-600 mb-2">
                     <i className="fas fa-book mr-2 text-[#007ACC]"></i>
-                    {collaborator.publications} ấn phẩm chung
+                    {collaborator.publications} joint publications
                   </div>
                 </div>
               </div>

@@ -3,75 +3,75 @@ import { motion } from "framer-motion";
 export default function Solutions() {
   const solutionsData = [
     {
-      title: "Tối ưu hóa & Triển khai Edge AI",
+      title: "Edge AI Optimization & Deployment",
       description:
-        "Nén, lượng tử hóa (INT8/GGUF/AWQ) và chuyển đổi mô hình sang ONNX Runtime / TensorRT / TFLite để chạy ổn định trên thiết bị nhúng hoặc GPU dung lượng VRAM thấp.",
+        "Model compression, quantization (INT8 / GGUF / AWQ), and runtime conversion to ONNX Runtime, TensorRT, or TFLite for embedded targets and low-VRAM GPUs.",
       icon: "fas fa-microchip",
       technologies: ["Quantization", "Pruning", "ONNX Runtime", "TensorRT", "TFLite"],
       benefits: [
-        "Giảm dung lượng và mức chiếm VRAM",
-        "Kiểm soát độ trễ suy luận thực tế",
-        "Chạy cục bộ không phụ thuộc hoàn toàn vào cloud",
+        "Smaller model footprint and controlled VRAM usage",
+        "Measured latency under strict hardware ceilings",
+        "Offline local execution without cloud lock-in",
       ],
     },
     {
       title: "AI Serving & Observability",
       description:
-        "Dựng cụm serving với NVIDIA Triton (Dynamic Batching) tách biệt mặt phẳng giám sát Prometheus & Grafana Provisioning-as-Code để theo dõi VRAM, queue wait và throughput.",
+        "Deploying NVIDIA Triton (Dynamic Batching) paired with an off-node Prometheus and Grafana Provisioning-as-Code stack tracking VRAM, queue wait, and throughput.",
       icon: "fas fa-server",
       technologies: ["NVIDIA Triton", "Prometheus", "Grafana", "Docker GPU", "Tailscale"],
       benefits: [
-        "Cấu hình tái dựng hoàn toàn bằng code",
-        "Theo dõi tách bạch queue latency vs compute latency",
-        "Giữ log giám sát ngay cả khi node GPU quá tải",
+        "Declarative configurations rebuilt in one command",
+        "Clear split between queue wait and compute latency",
+        "Observability survives GPU host OOMs or crashes",
       ],
     },
     {
       title: "Agentic Workflows & MCP Integration",
       description:
-        "Xây dựng AI Agent kết nối hệ thống nghiệp vụ qua MCP, tối ưu ngữ cảnh công cụ (lazy schema loading), thiết lập guardrails, phân quyền RBAC và kiểm soát chi phí vận hành.",
+        "Building tool-using AI agents connected via MCP, lazy schema loading to cut context bloat, RBAC policy checks, and race-safe cost/billing guardrails.",
       icon: "fas fa-robot",
       technologies: ["LLM Agents", "MCP", "RAG + RBAC", "FastAPI", "Cerbos"],
       benefits: [
-        "Giảm phình context khi tích hợp nhiều công cụ",
-        "Có cơ chế kiểm soát hạn mức và kiểm thử tự động",
-        "Dễ tích hợp vào quy trình n8n / backend hiện có",
+        "Lower marginal token overhead across large toolsets",
+        "Hard-cap cost controls and automated regression tests",
+        "Clean integration with n8n and existing backend APIs",
       ],
     },
     {
-      title: "Thị giác máy tính & Xử lý tài liệu",
+      title: "Computer Vision & Document Pipelines",
       description:
-        "Phát triển pipeline nhận diện, phân loại, giám sát hình ảnh và dịch thuật tài liệu kết hợp mô hình nhẹ cho môi trường công nghiệp, nông nghiệp và thiết bị biên.",
+        "End-to-end detection, classification, visual inspection, and document image translation pipelines engineered for industrial, agricultural, and edge constraints.",
       icon: "fas fa-camera",
       technologies: ["Computer Vision", "PyTorch", "OpenCV", "MobileNetV3", "RetinaFace"],
       benefits: [
-        "Tối ưu cân bằng giữa độ chính xác và FPS",
-        "Có benchmark đo lường rõ ràng trước khi đóng gói",
-        "Hỗ trợ xử lý tại chỗ để bảo vệ dữ liệu ảnh gốc",
+        "Balanced accuracy-to-FPS trade-offs",
+        "Reproducible benchmarks before packaging",
+        "On-device processing to preserve image privacy",
       ],
     },
     {
       title: "Automation & Data Microservices",
       description:
-        "Thiết kế microservice Python bất đồng bộ khai thác nguồn API chính thức (zero-proxy), chuẩn hóa dữ liệu và đẩy cảnh báo tự động sang Telegram / CRM.",
+        "Async Python microservices querying official public APIs (zero proxies), normalizing records into CRM-ready schemas, and pushing live alerts to Telegram or webhooks.",
       icon: "fas fa-code-branch",
       technologies: ["Python Async", "Apify Actors", "Telegram Bot", "PostgreSQL", "n8n"],
       benefits: [
-        "Chi phí vận hành thấp, không phụ thuộc proxy",
-        "Schema đầu ra thống nhất, có test hồi quy",
-        "Phù hợp cho pipeline dữ liệu B2B & thông báo tự động",
+        "Predictable low compute cost without proxy overhead",
+        "Structured schemas backed by automated test suites",
+        "Ready for B2B deal pipelines and real-time triggers",
       ],
     },
     {
-      title: "Phân tích chuỗi thời gian & Mô hình thay thế",
+      title: "Time-Series & Surrogate Modeling",
       description:
-        "Xây dựng mô hình dự báo chuỗi thời gian (TCN-GRU) cho hệ thống năng lượng và mô hình thay thế (Surrogate Modeling) giúp rút ngắn thời gian chạy mô phỏng kỹ thuật.",
+        "Hybrid time-series forecasting (TCN-GRU) for smart energy and Physical AI surrogate models that accelerate engineering simulation workflows.",
       icon: "fas fa-chart-line",
       technologies: ["Time Series", "TCN-GRU", "Surrogate Models", "Python", "MLflow"],
       benefits: [
-        "Rút ngắn thời gian tính toán so với mô phỏng truyền thống",
-        "Dễ tích hợp vào hệ thống giám sát và cảnh báo",
-        "Kiểm chứng bằng tập đánh giá rõ ràng",
+        "Faster iteration compared to full physics solvers",
+        "Straightforward integration with monitoring dashboards",
+        "Validated against held-out quantitative metrics",
       ],
     },
   ];
@@ -87,7 +87,7 @@ export default function Solutions() {
           viewport={{ once: true }}
         >
           <span className="relative inline-block">
-            Mảng Kỹ Thuật &amp; Triển Khai
+            Engineering Capabilities
             <div className="absolute bottom-0 left-0 right-0 mx-auto w-1/4 h-1 bg-[#007ACC]"></div>
           </span>
         </motion.h2>
@@ -102,10 +102,10 @@ export default function Solutions() {
           >
             <h3 className="text-xl font-semibold mb-4 text-[#2D2D2D] flex items-center">
               <i className="fas fa-cogs text-[#007ACC] mr-3"></i>
-              Cách tiếp cận kỹ thuật
+              Engineering Approach
             </h3>
             <p className="text-gray-700 mb-6 leading-relaxed">
-              Thay vì chạy theo mô hình lớn nhất, mình tập trung vào việc khớp bài toán thực tế với giới hạn phần cứng, độ trễ và chi phí vận hành: đo baseline trước, tối ưu có kiểm chứng, và đặt giám sát song song ngay từ đầu.
+              Instead of chasing the largest model, I match real product problems to hardware, latency, and cost constraints: establish a clean baseline first, optimize with verifiable benchmarks, and wire observability from day one.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -115,7 +115,7 @@ export default function Solutions() {
                   Edge AI &amp; Local Inference
                 </h4>
                 <p className="text-sm text-gray-600">
-                  Tối ưu mô hình chạy ổn định trên thiết bị biên, CPU hoặc GPU VRAM giới hạn.
+                  Optimizing models to run reliably on embedded targets, CPUs, or low-VRAM GPUs.
                 </p>
               </div>
 
@@ -125,7 +125,7 @@ export default function Solutions() {
                   AI Infra &amp; Observability
                 </h4>
                 <p className="text-sm text-gray-600">
-                  Serving, dynamic batching, metrics và provisioning cấu hình hoàn toàn bằng code.
+                  Serving, dynamic batching, telemetry, and infrastructure provisioned as code.
                 </p>
               </div>
 
@@ -135,7 +135,7 @@ export default function Solutions() {
                   Agentic Systems &amp; Automation
                 </h4>
                 <p className="text-sm text-gray-600">
-                  Xây dựng workflow AI Agent, MCP server, kiểm soát hạn mức và pipeline dữ liệu có kiểm thử.
+                  Building AI agent workflows, MCP servers, cost guardrails, and tested data pipelines.
                 </p>
               </div>
             </div>

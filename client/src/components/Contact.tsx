@@ -70,7 +70,7 @@ export default function Contact() {
           viewport={{ once: true }}
         >
           <span className="relative inline-block">
-            Liên Hệ
+            Contact
             <div className="absolute bottom-0 left-0 right-0 mx-auto w-1/4 h-1 bg-[#007ACC]"></div>
           </span>
         </motion.h2>
@@ -84,15 +84,15 @@ export default function Contact() {
             viewport={{ once: true }}
           >
             <div className="bg-white rounded-lg shadow-md p-6 h-full">
-              <h3 className="text-xl font-bold mb-4 text-[#007ACC]">Thông Tin Liên Hệ</h3>
+              <h3 className="text-xl font-bold mb-4 text-[#007ACC]">Contact Information</h3>
               <div className="space-y-4">
                 <div className="flex items-start space-x-3">
                   <div className="w-10 h-10 bg-[#007ACC]/10 rounded-full flex items-center justify-center text-[#007ACC]">
                     <i className="fas fa-map-marker-alt"></i>
                   </div>
                   <div>
-                    <h4 className="font-medium">Địa chỉ</h4>
-                    <p className="text-gray-600">Long Bien, Hanoi, Vietnam</p>
+                    <h4 className="font-medium">Location</h4>
+                    <p className="text-gray-600">Hanoi, Vietnam</p>
                   </div>
                 </div>
                 
@@ -155,7 +155,7 @@ export default function Contact() {
               <h3 className="text-xl font-bold mb-4 text-[#007ACC]">Send a Message</h3>
               <form onSubmit={handleSubmit} className="space-y-4">
                 <div>
-                  <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-1">Họ và tên</label>
+                  <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
                   <input 
                     type="text" 
                     id="name" 
@@ -181,7 +181,7 @@ export default function Contact() {
                 </div>
                 
                 <div>
-                  <label htmlFor="subject" className="block text-sm font-medium text-gray-700 mb-1">Tiêu đề</label>
+                  <label htmlFor="subject" className="block text-sm font-medium text-gray-700 mb-1">Subject</label>
                   <input 
                     type="text" 
                     id="subject" 
@@ -193,7 +193,7 @@ export default function Contact() {
                 </div>
                 
                 <div>
-                  <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-1">Nội dung</label>
+                  <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-1">Message</label>
                   <textarea 
                     id="message" 
                     name="message" 
@@ -218,7 +218,7 @@ export default function Contact() {
                       </svg>
                       Sending...
                     </>
-                  ) : "Gửi tin nhắn"}
+                  ) : "Send Message"}
                 </button>
               </form>
             </div>

@@ -14,7 +14,7 @@ export default function Projects() {
           viewport={{ once: true }}
         >
           <span className="relative inline-block">
-            Dự Án Nổi Bật
+            Featured Projects
             <div className="absolute bottom-0 left-0 right-0 mx-auto w-1/4 h-1 bg-[#007ACC]"></div>
           </span>
         </motion.h2>
@@ -74,7 +74,7 @@ export default function Projects() {
                           className="text-[#007ACC] font-medium hover:underline inline-flex items-center"
                         >
                           <i className="fas fa-newspaper mr-1"></i>
-                          Đọc bài kỹ thuật
+                          Read Tech Note
                         </Link>
                       )}
                       {project.partnerUrl && (
@@ -85,7 +85,7 @@ export default function Projects() {
                           className="text-[#007ACC] hover:underline inline-flex items-center"
                         >
                           <i className="fas fa-external-link-alt mr-1"></i>
-                          Tìm hiểu thêm
+                          View Details
                         </a>
                       )}
                     </div>

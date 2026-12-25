@@ -9,14 +9,14 @@ export default function Header() {
 
   // Navigation items
   const navItems = [
-    { label: "Trang chủ", href: "#home", icon: "fas fa-home" },
-    { label: "Giới thiệu", href: "#about", icon: "fas fa-user" },
-    { label: "Kinh nghiệm", href: "#experience", icon: "fas fa-briefcase" },
-    { label: "Dự án", href: "#projects", icon: "fas fa-laptop-code" },
-    { label: "Giải pháp", href: "#solutions", icon: "fas fa-lightbulb" },
-    { label: "Ấn phẩm", href: "#publications", icon: "fas fa-book" },
-    { label: "Đồng nghiệp", href: "#collaborators", icon: "fas fa-users" },
-    { label: "Liên hệ", href: "#contact", icon: "fas fa-envelope" }
+    { label: "Home", href: "#home", icon: "fas fa-home" },
+    { label: "About", href: "#about", icon: "fas fa-user" },
+    { label: "Experience", href: "#experience", icon: "fas fa-briefcase" },
+    { label: "Projects", href: "#projects", icon: "fas fa-laptop-code" },
+    { label: "Capabilities", href: "#solutions", icon: "fas fa-cogs" },
+    { label: "Publications", href: "#publications", icon: "fas fa-book" },
+    { label: "Collaborators", href: "#collaborators", icon: "fas fa-users" },
+    { label: "Contact", href: "#contact", icon: "fas fa-envelope" }
   ];
 
   // Handle scroll event to change header background and detect active section
@@ -80,7 +80,7 @@ export default function Header() {
             )}
           </div>
           <div>
-            <h1 className="text-lg font-bold text-[#2D2D2D]">ThS. KS. Phạm Tuấn Anh</h1>
+            <h1 className="text-lg font-bold text-[#2D2D2D]">Pham Tuan Anh, MSc, BEng</h1>
             <p className="text-xs text-gray-500 -mt-0.5">AI Engineer</p>
           </div>
         </motion.div>
@@ -134,8 +134,8 @@ export default function Header() {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.3, delay: navItems.length * 0.1 }}
           >
-            <i className="fas fa-headset mr-1"></i>
-            Liên hệ ngay
+            <i className="fas fa-envelope mr-1.5"></i>
+            Get in Touch
           </motion.a>
         </nav>
         
@@ -198,8 +198,8 @@ export default function Header() {
                   className="bg-[#007ACC] text-white px-3 py-2 rounded-md font-medium flex items-center justify-center"
                   onClick={closeMenu}
                 >
-                  <i className="fas fa-headset mr-2"></i>
-                  Liên hệ ngay
+                  <i className="fas fa-envelope mr-2"></i>
+                  Get in Touch
                 </a>
               </motion.div>
             </div>

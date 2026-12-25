@@ -13,7 +13,7 @@ export default function Publications() {
           viewport={{ once: true }}
         >
           <span className="relative inline-block">
-            Công Trình Nghiên Cứu
+            Publications &amp; Recognition
             <div className="absolute bottom-0 left-0 right-0 mx-auto w-1/4 h-1 bg-[#007ACC]"></div>
           </span>
         </motion.h2>
@@ -27,7 +27,7 @@ export default function Publications() {
         >
           <div className="mb-12">
             <div className="flex items-center mb-6">
-              <h3 className="text-xl font-semibold text-[#007ACC]">Công Trình Nghiên Cứu</h3>
+              <h3 className="text-xl font-semibold text-[#007ACC]">Selected Publications</h3>
               <div className="flex-grow border-t border-gray-200 ml-4"></div>
             </div>
             
@@ -88,7 +88,7 @@ export default function Publications() {
                         className="text-xs text-[#007ACC] hover:underline inline-flex items-center"
                       >
                         <i className="fas fa-external-link-alt mr-1"></i>
-                        Xem bài báo
+                        View Paper
                       </a>
                     )}
                   </div>
@@ -99,7 +99,7 @@ export default function Publications() {
           
           <div>
             <div className="flex items-center mb-6">
-              <h3 className="text-xl font-semibold text-[#007ACC]">Giải Thưởng & Chứng Chỉ</h3>
+              <h3 className="text-xl font-semibold text-[#007ACC]">Honors, Media &amp; Certifications</h3>
               <div className="flex-grow border-t border-gray-200 ml-4"></div>
             </div>
             
@@ -138,8 +138,8 @@ export default function Publications() {
                           rel="noopener noreferrer"
                           className="text-xs text-[#007ACC] hover:underline inline-flex items-center"
                         >
-                          <i className="fas fa-certificate mr-1"></i>
-                          Tổ chức cấp chứng chỉ
+                          <i className="fas fa-external-link-alt mr-1"></i>
+                          {"linkLabel" in award && award.linkLabel ? award.linkLabel : "View Reference"}
                         </a>
                       )}
                     </div>

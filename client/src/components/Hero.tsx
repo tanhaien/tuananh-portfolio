@@ -29,7 +29,7 @@ export default function Hero() {
           </motion.div>
 
           <h1 className="text-4xl md:text-5xl font-bold mb-3 text-[#2D2D2D] tracking-tight">
-            <span className="block">ThS. KS. Phạm Tuấn Anh</span>
+            <span className="block">Pham Tuan Anh, MSc, BEng</span>
           </h1>
 
           <p className="text-lg md:text-xl font-medium text-[#007ACC] mb-5">
@@ -42,7 +42,7 @@ export default function Hero() {
             animate={{ opacity: 1 }}
             transition={{ duration: 0.5, delay: 0.4 }}
           >
-            Kỹ sư AI làm việc xoay quanh xây dựng sản phẩm ứng dụng LLM/Agentic AI, tối ưu hóa mô hình cho thiết bị biên (Edge AI / Computer Vision) và triển khai hạ tầng serving, giám sát hệ thống thực tế.
+            AI Engineer focused on building production LLM/Agentic applications, optimizing Vision and Edge AI models for constrained hardware, and running reproducible serving and observability infrastructure.
           </motion.p>
 
           <motion.div
@@ -53,10 +53,10 @@ export default function Hero() {
           >
             <h3 className="font-semibold text-[#007ACC] mb-1.5 flex items-center text-sm">
               <i className="fas fa-terminal mr-2"></i>
-              Trọng tâm hiện tại
+              Current Focus
             </h3>
             <p className="text-sm text-gray-700 leading-relaxed">
-              Phát triển sản phẩm AI đa dịch vụ (billing, guardrails, tích hợp workflow), xây dựng công cụ MCP / Agent Harness, và thực hành tối ưu suy luận cục bộ với <strong>NVIDIA Triton</strong>, <strong>ONNX Runtime</strong>, <strong>Prometheus/Grafana</strong> trên phần cứng hạn chế tài nguyên.
+              Multi-service enterprise AI products (billing hard-caps, guardrails, workflow integration), MCP middleware &amp; agent harnesses, and local inference benchmarking with <strong>NVIDIA Triton</strong>, <strong>ONNX Runtime</strong>, and <strong>Prometheus/Grafana</strong>.
             </p>
           </motion.div>
 
@@ -71,21 +71,21 @@ export default function Hero() {
               className="bg-[#007ACC] text-white px-5 py-2.5 rounded-md font-medium hover:bg-[#0069B4] transition-colors flex items-center text-sm"
             >
               <i className="fas fa-laptop-code mr-2"></i>
-              Dự án nổi bật
+              Featured Projects
             </a>
             <Link
               href="/blog"
               className="border border-[#007ACC] text-[#007ACC] px-5 py-2.5 rounded-md font-medium hover:bg-[#007ACC]/10 transition-colors flex items-center text-sm"
             >
               <i className="fas fa-newspaper mr-2"></i>
-              Đọc Tech Blog
+              Tech Blog (EN / VI)
             </Link>
             <a
               href="#contact"
               className="border border-gray-300 text-gray-700 px-5 py-2.5 rounded-md font-medium hover:bg-gray-100 transition-colors flex items-center text-sm"
             >
               <i className="fas fa-envelope mr-2"></i>
-              Trao đổi &amp; Liên hệ
+              Get in Touch
             </a>
           </motion.div>
 
@@ -132,7 +132,7 @@ export default function Hero() {
             <div className="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white shadow-lg relative bg-white">
               <img
                 src="/images/profile/profile-photo.jpg"
-                alt="ThS. KS. Phạm Tuấn Anh"
+                alt="Pham Tuan Anh, MSc, BEng"
                 className="w-full h-full object-cover"
               />
             </div>
@@ -179,7 +179,7 @@ export default function Hero() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 1.2, duration: 0.8 }}
       >
-        <span className="text-xs mb-1.5">Cuộn xuống để xem thêm</span>
+        <span className="text-xs mb-1.5">Scroll to explore</span>
         <motion.div
           animate={{ y: [0, 6, 0] }}
           transition={{ duration: 1.5, repeat: Infinity }}

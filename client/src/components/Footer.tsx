@@ -27,7 +27,7 @@ export default function Footer() {
                   TA
                 </div>
                 <div>
-                  <p className="font-medium text-lg">ThS. KS. Phạm Tuấn Anh</p>
+                  <p className="font-medium text-lg">Pham Tuan Anh, MSc, BEng</p>
                   <p className="text-sm text-gray-300">AI Engineer</p>
                 </div>
               </div>
@@ -110,7 +110,7 @@ export default function Footer() {
             >
               <h3 className="text-lg font-semibold mb-4 flex items-center">
                 <i className="fas fa-map-marker-alt mr-2 text-[#007ACC]"></i>
-                Liên hệ
+                Contact
               </h3>
               <p className="flex items-start space-x-3 mb-2">
                 <i className="fas fa-envelope mt-1 text-[#007ACC]"></i>
@@ -122,7 +122,7 @@ export default function Footer() {
               </p>
               <p className="flex items-start space-x-3">
                 <i className="fas fa-map-pin mt-1 text-[#007ACC]"></i>
-                <span className="text-sm">Hà Nội, Việt Nam</span>
+                <span className="text-sm">Hanoi, Vietnam</span>
               </p>
             </motion.div>
           </div>
@@ -136,7 +136,7 @@ export default function Footer() {
           viewport={{ once: true }}
         >
           <div className="flex flex-col md:flex-row justify-between items-center">
-            <p className="text-sm text-gray-400 mb-4 md:mb-0">© {new Date().getFullYear()} Phạm Tuấn Anh. All rights reserved.</p>
+            <p className="text-sm text-gray-400 mb-4 md:mb-0">© {new Date().getFullYear()} Pham Tuan Anh. All rights reserved.</p>
             
             <div className="flex space-x-4">
               {socialLinks.map((link, index) => (

@@ -13,16 +13,16 @@ export default function About() {
             viewport={{ once: true }}
           >
             <h2 className="text-3xl font-bold mb-4 relative inline-block">
-              Giới thiệu
+              About
               <div className="absolute bottom-0 left-0 w-1/2 h-1 bg-[#007ACC]"></div>
             </h2>
             <p className="text-gray-700 mb-6 leading-relaxed">
-              Kỹ sư AI tập trung vào việc đưa mô hình học máy và hệ thống tác tử (Agentic AI) chạy ổn định, dễ quan sát và tiết kiệm tài nguyên trong môi trường thực tế.
+              AI Engineer focused on shipping reliable, observable, and resource-efficient ML models and agentic systems in production.
             </p>
             <div className="flex flex-col space-y-3 text-sm">
               <div className="flex items-center space-x-3">
                 <i className="fas fa-map-marker-alt text-[#007ACC] w-5"></i>
-                <span>Hà Nội, Việt Nam</span>
+                <span>Hanoi, Vietnam</span>
               </div>
               <div className="flex items-center space-x-3">
                 <i className="fas fa-envelope text-[#007ACC] w-5"></i>
@@ -67,17 +67,17 @@ export default function About() {
             viewport={{ once: true }}
           >
             <div className="mb-8">
-              <h3 className="text-xl font-semibold mb-3">Tóm tắt chuyên môn</h3>
+              <h3 className="text-xl font-semibold mb-3">Professional Summary</h3>
               <p className="text-gray-700 mb-3 leading-relaxed">
-                Kỹ sư AI đang làm việc tại <strong>FPT Software AI Center</strong>, từng tham gia các bài toán từ triển khai sản phẩm trợ lý LLM đa dịch vụ, mô hình thay thế vật lý (CFD Surrogate), tối ưu hóa mô hình Thị giác máy tính &amp; Edge AI cho tới xây dựng công cụ MCP và hạ tầng serving cục bộ.
+                AI Engineer at <strong>FPT Software AI Center</strong> working across multi-service enterprise LLM products, Physical AI surrogate modeling (CFD), Edge AI &amp; Computer Vision optimization, MCP middleware, and local inference infrastructure.
               </p>
               <p className="text-gray-700 leading-relaxed">
-                Mình ưu tiên cách tiếp cận đo đạc bằng số liệu, cấu hình bằng code (Infra-as-Code) và ghi chép lại các sự cố thực tế để hệ thống có thể tái dựng và kiểm chứng rõ ràng.
+                I prefer measurement over hype: declarative Infra-as-Code, reproducible benchmarks, and written incident postmortems so every system can be audited and rebuilt cleanly.
               </p>
             </div>
 
             <div className="mb-8">
-              <h3 className="text-xl font-semibold mb-4">Kỹ năng &amp; Công nghệ</h3>
+              <h3 className="text-xl font-semibold mb-4">Technical Stack</h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="bg-[#E5E5E5]/30 p-4 rounded-lg">
                   <h4 className="font-medium mb-2 text-[#007ACC]">AI / ML &amp; Agentic</h4>
@@ -92,7 +92,7 @@ export default function About() {
                   </p>
                 </div>
                 <div className="bg-[#E5E5E5]/30 p-4 rounded-lg">
-                  <h4 className="font-medium mb-2 text-[#007ACC]">Ngôn ngữ &amp; Framework</h4>
+                  <h4 className="font-medium mb-2 text-[#007ACC]">Languages &amp; Frameworks</h4>
                   <p className="text-sm text-gray-700">
                     Python (Async), TypeScript, C/C++, PyTorch, TensorFlow Lite, NCNN, CUDA/cuDNN, FastAPI, React, PostgreSQL, Cerbos
                   </p>
@@ -107,42 +107,57 @@ export default function About() {
             </div>
 
             <div className="mb-8">
-              <h3 className="text-xl font-semibold mb-3">Đóng góp mã nguồn mở</h3>
-              <div className="bg-[#E5E5E5]/20 p-4 rounded-lg text-sm text-gray-700">
-                <p className="leading-relaxed">
-                  <strong>OpenAI Codex (Linux sandbox):</strong> Phân tích và báo cáo lỗi tương thích Ubuntu AppArmor / Bubblewrap kèm lệnh tái hiện và bằng chứng kernel audit tại{" "}
-                  <a
-                    href="https://github.com/openai/codex/issues/29908#issuecomment-6056871870"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-[#007ACC] hover:underline font-medium"
-                  >
-                    openai/codex#29908
-                  </a>
-                  .
-                </p>
+              <h3 className="text-xl font-semibold mb-3">Open-Source &amp; Media Highlights</h3>
+              <div className="space-y-3 text-sm text-gray-700">
+                <div className="bg-[#E5E5E5]/20 p-4 rounded-lg">
+                  <p className="leading-relaxed">
+                    <strong>OpenAI Codex (Linux sandbox):</strong> Documented an Ubuntu AppArmor / Bubblewrap failure with reproducible commands and kernel audit evidence in{" "}
+                    <a
+                      href="https://github.com/openai/codex/issues/29908#issuecomment-6056871870"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[#007ACC] hover:underline font-medium"
+                    >
+                      openai/codex#29908
+                    </a>
+                    .
+                  </p>
+                </div>
+                <div className="bg-[#E5E5E5]/20 p-4 rounded-lg">
+                  <p className="leading-relaxed">
+                    <strong>FPT QACI Technology PhD Feature (Chungta.vn, Jun 2026):</strong> Interviewed on bridging Agentic AI and Edge AI directly with production products (<em>&ldquo;making AI smarter, yet lighter and more practical&rdquo;</em>) and subsequently received a QACI PhD scholarship offer (opted to remain focused on applied industry engineering).{" "}
+                    <a
+                      href="https://chungta.vn/nguoi-fpt/chuong-trinh-tien-si-cong-nghe-fpt-qua-goc-nhin-nguoi-trong-cuoc-1141599.html"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[#007ACC] hover:underline font-medium"
+                    >
+                      Read article (VI)
+                    </a>
+                  </p>
+                </div>
               </div>
             </div>
 
             <div>
-              <h3 className="text-xl font-semibold mb-4">Học vấn</h3>
+              <h3 className="text-xl font-semibold mb-4">Education</h3>
               <div className="space-y-4">
                 <div className="bg-[#E5E5E5]/20 p-4 rounded-lg">
-                  <h4 className="font-medium">Thạc sĩ Công nghệ Thông tin và Truyền thông</h4>
+                  <h4 className="font-medium">M.Sc. in Information and Communication Technology</h4>
                   <p className="text-sm text-gray-600 mb-1">
-                    Học viện Công nghệ Bưu chính Viễn thông (PTIT) · 2022 – 2024
+                    Posts and Telecommunications Institute of Technology (PTIT) · 2022 – 2024
                   </p>
                   <p className="text-sm text-gray-700">
-                    Luận văn tập trung vào tối ưu hóa mạng nơ-ron tích chập nhẹ (CNN) cho bài toán phân loại ảnh nông nghiệp trên hạ tầng thiết bị biên.
+                    Thesis focused on lightweight Convolutional Neural Network (CNN) optimization for agricultural image classification on edge hardware.
                   </p>
                 </div>
                 <div className="bg-[#E5E5E5]/20 p-4 rounded-lg">
-                  <h4 className="font-medium">Kỹ sư Công nghệ Thông tin và Truyền thông</h4>
+                  <h4 className="font-medium">B.Eng. in Information and Communication Technology</h4>
                   <p className="text-sm text-gray-600 mb-1">
-                    Học viện Công nghệ Bưu chính Viễn thông (PTIT) · 2017 – 2022
+                    Posts and Telecommunications Institute of Technology (PTIT) · 2017 – 2022
                   </p>
                   <p className="text-sm text-gray-700">
-                    Đồ án tốt nghiệp về ứng dụng học sâu trong xử lý ảnh nông nghiệp.
+                    Capstone project on Deep Learning for agricultural image processing.
                   </p>
                 </div>
               </div>

@@ -13,7 +13,7 @@ export default function Experience() {
           viewport={{ once: true }}
         >
           <span className="relative inline-block">
-            Kinh Nghiệm Làm Việc
+            Work Experience
             <div className="absolute bottom-0 left-0 right-0 mx-auto w-1/4 h-1 bg-[#007ACC]"></div>
           </span>
         </motion.h2>
@@ -74,7 +74,7 @@ export default function Experience() {
                               className="text-xs text-[#007ACC] hover:underline flex items-center"
                             >
                               <i className="fas fa-external-link-alt mr-1"></i>
-                              Tìm hiểu thêm về tổ chức
+                              Visit organization
                             </a>
                           </div>
                         )}
@@ -128,7 +128,7 @@ export default function Experience() {
                               className="text-xs text-[#007ACC] hover:underline flex items-center"
                             >
                               <i className="fas fa-external-link-alt mr-1"></i>
-                              Tìm hiểu thêm về tổ chức
+                              Visit organization
                             </a>
                           </div>
                         )}
