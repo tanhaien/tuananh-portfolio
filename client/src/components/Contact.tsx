@@ -130,14 +130,14 @@ export default function Contact() {
               <div className="mt-8">
                 <h3 className="text-xl font-bold mb-4 text-[#007ACC]">Connect</h3>
                 <div className="flex space-x-4">
-                  <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-[#007ACC]/10 rounded-full flex items-center justify-center text-[#007ACC] hover:bg-[#007ACC] hover:text-white transition-colors">
+                  <a href="https://www.linkedin.com/in/tuan-anh-pham-852bb529b/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-[#007ACC]/10 rounded-full flex items-center justify-center text-[#007ACC] hover:bg-[#007ACC] hover:text-white transition-colors" aria-label="LinkedIn">
                     <i className="fab fa-linkedin-in"></i>
                   </a>
-                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-[#007ACC]/10 rounded-full flex items-center justify-center text-[#007ACC] hover:bg-[#007ACC] hover:text-white transition-colors">
+                  <a href="https://github.com/tanhaien" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-[#007ACC]/10 rounded-full flex items-center justify-center text-[#007ACC] hover:bg-[#007ACC] hover:text-white transition-colors" aria-label="GitHub">
                     <i className="fab fa-github"></i>
                   </a>
-                  <a href="https://researchgate.net" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-[#007ACC]/10 rounded-full flex items-center justify-center text-[#007ACC] hover:bg-[#007ACC] hover:text-white transition-colors">
-                    <i className="fab fa-researchgate"></i>
+                  <a href="https://scholar.google.com/citations?user=lc6mGQkAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-[#007ACC]/10 rounded-full flex items-center justify-center text-[#007ACC] hover:bg-[#007ACC] hover:text-white transition-colors" aria-label="Google Scholar">
+                    <i className="fas fa-graduation-cap"></i>
                   </a>
                 </div>
               </div>

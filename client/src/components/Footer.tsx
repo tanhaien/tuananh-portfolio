@@ -1,13 +1,13 @@
 import { motion } from "framer-motion";
+import { Link } from "wouter";
 
 export default function Footer() {
   // Social media links
   const socialLinks = [
-    { icon: "fab fa-linkedin", url: "https://linkedin.com", label: "LinkedIn" },
-    { icon: "fab fa-github", url: "https://github.com", label: "GitHub" },
-    { icon: "fab fa-twitter", url: "https://twitter.com", label: "Twitter" },
-    { icon: "fab fa-medium", url: "https://medium.com", label: "Medium" },
-    { icon: "fas fa-envelope", url: "mailto:contact@example.com", label: "Email" }
+    { icon: "fab fa-linkedin", url: "https://www.linkedin.com/in/tuan-anh-pham-852bb529b/", label: "LinkedIn" },
+    { icon: "fab fa-github", url: "https://github.com/tanhaien", label: "GitHub" },
+    { icon: "fas fa-graduation-cap", url: "https://scholar.google.com/citations?user=lc6mGQkAAAAJ&hl=en", label: "Google Scholar" },
+    { icon: "fas fa-envelope", url: "mailto:tuananh.ai.en@gmail.com", label: "Email" }
   ];
   
   return (
@@ -67,6 +67,9 @@ export default function Footer() {
                 <a href="#collaborators" className="text-sm hover:text-[#007ACC] transition-colors flex items-center">
                   <i className="fas fa-chevron-right text-xs mr-2 text-[#007ACC]"></i> Collaborators
                 </a>
+                <Link href="/blog" className="text-sm hover:text-[#007ACC] transition-colors flex items-center">
+                  <i className="fas fa-chevron-right text-xs mr-2 text-[#007ACC]"></i> Tech Blog
+                </Link>
                 <a href="#contact" className="text-sm hover:text-[#007ACC] transition-colors flex items-center">
                   <i className="fas fa-chevron-right text-xs mr-2 text-[#007ACC]"></i> Contact
                 </a>
@@ -111,11 +114,11 @@ export default function Footer() {
               </h3>
               <p className="flex items-start space-x-3 mb-2">
                 <i className="fas fa-envelope mt-1 text-[#007ACC]"></i>
-                <span className="text-sm">contact@tuananh.dev</span>
+                <a href="mailto:tuananh.ai.en@gmail.com" className="text-sm hover:text-[#007ACC] transition-colors">tuananh.ai.en@gmail.com</a>
               </p>
               <p className="flex items-start space-x-3 mb-2">
                 <i className="fas fa-phone-alt mt-1 text-[#007ACC]"></i>
-                <span className="text-sm">+84 123 456 789</span>
+                <span className="text-sm">0963334684</span>
               </p>
               <p className="flex items-start space-x-3">
                 <i className="fas fa-map-pin mt-1 text-[#007ACC]"></i>

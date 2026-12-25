@@ -84,6 +84,19 @@ export const experienceData = [
 // Projects Data
 export const projectsData = [
   {
+    title: "AI Infra Local Lab (Triton + Prometheus/Grafana)",
+    organization: "Open-Source Lab · Infra-as-Code",
+    year: "2026",
+    description: "Cụm thực hành AI Infrastructure 2 node qua Tailscale: tách riêng mặt phẳng giám sát (Prometheus + Grafana Provisioning-as-Code) khỏi node GPU GTX 1050 Ti 4GB (sm_61) chạy NVIDIA Triton 24.07-py3 với ONNX Runtime (IR v10) và Dynamic Batching ([4, 8]).",
+    technologies: ["NVIDIA Triton", "ONNX Runtime", "Prometheus", "Grafana", "Docker GPU"],
+    icon: "fa-network-wired",
+    imageUrl: "/images/blog/architecture-animated.svg",
+    partnerLogo: "",
+    partnerUrl: "https://github.com/tanhaien/ai-infra-lab",
+    articleUrl: "/blog/triton-dynamic-batching-gtx-1050ti",
+    partnerDescription: "Benchmark Stage 02B (16 req đồng thời): 16 request gom thành 3 lượt chạy GPU (avg_batch_size = 5.33), p50 = 16.8 ms, avg_queue = 6.75 ms vs avg_compute = 0.10 ms."
+  },
+  {
     title: "Zero-Proxy B2B Data & MCP Actor Suite",
     organization: "Independent Product · Apify Store",
     year: "2026",
@@ -291,36 +304,6 @@ export const awardsData = [
 // Collaborators Data
 export const collaboratorsData = [
   {
-    name: "PGS.TS. Hoàng Trọng Minh",
-    title: "Giảng viên, Trưởng bộ môn mạng viễn thông",
-    organization: "Học viện Công nghệ Bưu chính Viễn thông (PTIT)",
-    description: "Chuyên gia về điều khiển thông minh, bảo mật và hiệu suất mạng trong điện toán biên di động và mạng di động 5G. Áp dụng phân tích toán học để mô hình hóa và phân tích hành vi của các hệ thống phức tạp.",
-    imageUrl: "/images/collaborators/hoang-trong-minh.jpg",
-    email: "hoangminhtrong@ptit.edu.vn",
-    googleScholar: "https://scholar.google.com/citations?user=HTMinhPTIT",
-    publications: 6
-  },
-  {
-    name: "GS.TS. Nguyễn Văn A",
-    title: "Giáo sư hướng dẫn",
-    organization: "Học viện Công nghệ Bưu chính Viễn thông (PTIT)",
-    description: "Chuyên gia hàng đầu về Thị giác máy tính và AI. Đã hướng dẫn luận văn thạc sĩ và nhiều nghiên cứu về phát hiện bệnh cây trồng sử dụng Deep Learning.",
-    imageUrl: "/images/collaborators/professor-1.jpg",
-    email: "nguyenvana@ptit.edu.vn",
-    googleScholar: "https://scholar.google.com/citations?user=ABC123",
-    publications: 3
-  },
-  {
-    name: "PGS.TS. Trần Thị B",
-    title: "Đồng nghiên cứu",
-    organization: "Đại học Nam-Đông Na Uy (USN)",
-    description: "Chuyên gia về xử lý tín hiệu và hệ thống MIMO. Cùng hợp tác trong các nghiên cứu về bộ dò tín hiệu MIMO Deep Learning.",
-    imageUrl: "/images/collaborators/professor-2.jpg",
-    email: "tranthib@usn.no",
-    googleScholar: "https://scholar.google.com/citations?user=DEF456",
-    publications: 2
-  },
-  {
     name: "TS. Khoa NGUYEN",
     title: "AI Engineer",
     organization: "FPT Software AI Center",
@@ -329,45 +312,5 @@ export const collaboratorsData = [
     email: "khoanguyen@fptsoftware.com",
     googleScholar: "https://scholar.google.com/citations?user=KhoaNguyen",
     publications: 2
-  },
-  {
-    name: "TS. Phạm Văn C",
-    title: "Cố vấn kỹ thuật",
-    organization: "FPT AI Center",
-    description: "Chuyên gia về AI Edge và tối ưu hóa mô hình. Cố vấn kỹ thuật cho các dự án triển khai AI trên thiết bị Edge.",
-    imageUrl: "/images/collaborators/professor-3.jpg",
-    email: "phamvanc@fpt.com",
-    googleScholar: "https://scholar.google.com/citations?user=GHI789",
-    publications: 1
-  },
-  {
-    name: "TS. Lê Thị D",
-    title: "Đồng tác giả",
-    organization: "Viện Nghiên cứu Quốc tế về AI và Dữ liệu",
-    description: "Chuyên gia về khoa học dữ liệu và học máy. Cộng tác trong nhiều bài báo về dự đoán năng lượng mặt trời và tối ưu hóa IoT.",
-    imageUrl: "/images/collaborators/professor-4.jpg",
-    email: "lethid@institute.org",
-    googleScholar: "https://scholar.google.com/citations?user=JKL012",
-    publications: 4
-  },
-  {
-    name: "ThS. Vũ Hoàng E",
-    title: "Đồng nghiên cứu",
-    organization: "Trung tâm Nghiên cứu Nông nghiệp Thông minh",
-    description: "Chuyên gia về ứng dụng AI trong nông nghiệp. Phối hợp nghiên cứu về phát hiện bệnh cây trồng trên các thiết bị IoT.",
-    imageUrl: "/images/collaborators/collaborator-1.jpg",
-    email: "vuhoange@agricultural.edu",
-    googleScholar: "",
-    publications: 1
-  },
-  {
-    name: "TS. Hoàng Quốc F",
-    title: "Mentor",
-    organization: "SoftBank Research",
-    description: "Chuyên gia về mô phỏng vật lý và CFD. Hướng dẫn dự án phát triển mô hình thay thế cho động lực học chất lỏng tính toán.",
-    imageUrl: "/images/collaborators/collaborator-2.jpg",
-    email: "hoangquocf@softbank.com",
-    googleScholar: "https://scholar.google.com/citations?user=MNO345",
-    publications: 0
   }
 ];

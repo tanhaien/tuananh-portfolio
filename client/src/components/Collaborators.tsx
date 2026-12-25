@@ -19,7 +19,7 @@ export default function Collaborators() {
           </p>
         </motion.div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className={`grid gap-8 ${collaboratorsData.length === 1 ? "grid-cols-1 max-w-2xl mx-auto" : "grid-cols-1 md:grid-cols-2 lg:grid-cols-3"}`}>
           {collaboratorsData.map((collaborator, index) => (
             <motion.div
               key={index}
