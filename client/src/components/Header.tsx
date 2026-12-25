@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { Link } from "wouter";
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -118,6 +119,14 @@ export default function Header() {
             );
           })}
           
+          <Link
+            href="/blog"
+            className="ml-2 px-3 py-2 rounded-md font-medium text-sm border border-[#007ACC]/30 text-[#007ACC] hover:bg-[#007ACC]/10 transition-colors flex items-center"
+          >
+            <i className="fas fa-newspaper mr-1"></i>
+            Tech Blog
+          </Link>
+
           <motion.a 
             href="#contact"
             className="ml-2 px-4 py-2 bg-[#007ACC] text-white rounded-md font-medium text-sm shadow-sm hover:bg-[#0069B4] transition-colors flex items-center"
@@ -171,11 +180,19 @@ export default function Header() {
               ))}
               
               <motion.div 
-                className="border-t border-gray-100 pt-2 mt-2"
+                className="border-t border-gray-100 pt-2 mt-2 space-y-2"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.3 }}
               >
+                <Link
+                  href="/blog"
+                  className="border border-[#007ACC]/30 text-[#007ACC] px-3 py-2 rounded-md font-medium flex items-center justify-center hover:bg-[#007ACC]/10"
+                  onClick={closeMenu}
+                >
+                  <i className="fas fa-newspaper mr-2"></i>
+                  Tech Blog
+                </Link>
                 <a 
                   href="#contact"
                   className="bg-[#007ACC] text-white px-3 py-2 rounded-md font-medium flex items-center justify-center"

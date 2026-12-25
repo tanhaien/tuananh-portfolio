@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Link } from "wouter";
 import { projectsData } from "@/lib/data";
 
 export default function Projects() {
@@ -66,16 +67,28 @@ export default function Projects() {
                 {project.partnerDescription && (
                   <div className="mb-3 bg-[#E5E5E5]/30 p-2 rounded text-xs text-gray-700 italic">
                     <p>{project.partnerDescription}</p>
-                    {project.partnerUrl && (
-                      <a 
-                        href={project.partnerUrl} 
-                        target="_blank" 
-                        rel="noopener noreferrer"
-                        className="text-[#007ACC] hover:underline mt-1 inline-block"
-                      >
-                        Tìm hiểu thêm
-                      </a>
-                    )}
+                    <div className="flex flex-wrap gap-3 mt-1.5 not-italic">
+                      {"articleUrl" in project && project.articleUrl && (
+                        <Link
+                          href={project.articleUrl}
+                          className="text-[#007ACC] font-medium hover:underline inline-flex items-center"
+                        >
+                          <i className="fas fa-newspaper mr-1"></i>
+                          Đọc bài kỹ thuật
+                        </Link>
+                      )}
+                      {project.partnerUrl && (
+                        <a 
+                          href={project.partnerUrl} 
+                          target="_blank" 
+                          rel="noopener noreferrer"
+                          className="text-[#007ACC] hover:underline inline-flex items-center"
+                        >
+                          <i className="fas fa-external-link-alt mr-1"></i>
+                          Tìm hiểu thêm
+                        </a>
+                      )}
+                    </div>
                   </div>
                 )}
 
