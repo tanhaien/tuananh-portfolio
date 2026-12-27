@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" fill="none">
+  <defs>
+    <linearGradient id="flow1" x1="40" y1="180" x2="600" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="#0B1120"/>
+  <g stroke="#1E293B" stroke-width="1" opacity="0.55">
+    <path d="M0 72H640M0 144H640M0 216H640M0 288H640M128 0V360M256 0V360M384 0V360M512 0V360"/>
+  </g>
+  <rect x="24" y="20" width="246" height="26" rx="13" fill="#0EA5E9" fill-opacity="0.2" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="147" y="37" text-anchor="middle" fill="#E0F2FE" font-family="Inter, sans-serif" font-size="11" font-weight="600">PHYSICAL AI · CFD SURROGATE</text>
+
+  <!-- Streamlines around obstacle -->
+  <path d="M40 118 C160 118, 210 92, 310 92 C410 92, 460 120, 600 120" stroke="url(#flow1)" stroke-width="2.5" opacity="0.9"/>
+  <path d="M40 148 C155 148, 200 118, 310 118 C420 118, 465 148, 600 148" stroke="url(#flow1)" stroke-width="2.5" opacity="0.75"/>
+  <path d="M40 180 C150 180, 195 148, 310 148 C425 148, 470 180, 600 180" stroke="#38BDF8" stroke-width="2" stroke-dasharray="6 5" opacity="0.65"/>
+  <path d="M40 212 C155 212, 200 242, 310 242 C420 242, 465 212, 600 212" stroke="url(#flow1)" stroke-width="2.5" opacity="0.75"/>
+  <path d="M40 242 C160 242, 210 268, 310 268 C410 268, 460 240, 600 240" stroke="url(#flow1)" stroke-width="2.5" opacity="0.9"/>
+
+  <!-- Airfoil / geometry center -->
+  <path d="M235 180 C255 152, 335 154, 392 180 C335 204, 255 208, 235 180 Z" fill="#1E293B" stroke="#38BDF8" stroke-width="2.2"/>
+  <circle cx="295" cy="180" r="4" fill="#34D399"/>
+  <circle cx="332" cy="180" r="4" fill="#38BDF8"/>
+
+  <!-- Info cards -->
+  <rect x="28" y="284" width="276" height="48" rx="10" fill="#0F172A" stroke="#334155"/>
+  <text x="44" y="305" fill="#7DD3FC" font-family="Inter, sans-serif" font-size="11" font-weight="700">Neural Surrogate Acceleration</text>
+  <text x="44" y="321" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10">Fast inference vs iterative CFD solvers</text>
+
+  <rect x="336" y="284" width="276" height="48" rx="10" fill="#0F172A" stroke="#34D399" stroke-opacity="0.6"/>
+  <text x="352" y="305" fill="#6EE7B7" font-family="Inter, sans-serif" font-size="11" font-weight="700">Validated Enterprise Delivery</text>
+  <text x="352" y="321" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10">100/100 Client Satisfaction Score · PyTorch</text>
+</svg>

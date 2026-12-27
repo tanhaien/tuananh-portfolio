@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" fill="none">
+  <rect width="640" height="360" fill="#0B1120"/>
+  <g stroke="#1E293B" stroke-width="1" opacity="0.55">
+    <path d="M0 90H640M0 180H640M0 270H640"/>
+  </g>
+  <rect x="24" y="20" width="252" height="26" rx="13" fill="#818CF8" fill-opacity="0.2" stroke="#818CF8" stroke-opacity="0.5"/>
+  <text x="150" y="37" text-anchor="middle" fill="#E0E7FF" font-family="Inter, sans-serif" font-size="11" font-weight="600">RBAC-RAG ERP &amp; CPU VLM BENCH</text>
+
+  <!-- Left panel: RBAC RAG -->
+  <rect x="28" y="72" width="284" height="218" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-width="1.6"/>
+  <text x="48" y="100" fill="#7DD3FC" font-family="Inter, sans-serif" font-size="12" font-weight="700">RBAC-Controlled RAG ERP</text>
+  <rect x="48" y="118" width="244" height="34" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="170" y="139" text-anchor="middle" fill="#E0F2FE" font-family="Inter, sans-serif" font-size="11" font-weight="600">Cerbos Policy Gate (Role-Scoped)</text>
+  <rect x="48" y="164" width="116" height="44" rx="8" fill="#0B1120" stroke="#475569"/>
+  <text x="106" y="184" text-anchor="middle" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="11" font-weight="600">FastAPI + React</text>
+  <text x="106" y="199" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="9.5">Dockerized Stack</text>
+  <rect x="176" y="164" width="116" height="44" rx="8" fill="#0B1120" stroke="#475569"/>
+  <text x="234" y="184" text-anchor="middle" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="11" font-weight="600">PostgreSQL</text>
+  <text x="234" y="199" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="9.5">Vector + ERP Data</text>
+  <rect x="48" y="222" width="244" height="48" rx="8" fill="#064E3B" fill-opacity="0.55" stroke="#34D399" stroke-opacity="0.5"/>
+  <text x="170" y="244" text-anchor="middle" fill="#A7F3D0" font-family="Inter, sans-serif" font-size="11" font-weight="600">Zero Unauthorized Retrieval Leaks</text>
+  <text x="170" y="260" text-anchor="middle" fill="#6EE7B7" font-family="Inter, sans-serif" font-size="9.5">Enforced before prompt assembly</text>
+
+  <!-- Right panel: VLM CPU Optimization -->
+  <rect x="328" y="72" width="284" height="218" rx="14" fill="#0F172A" stroke="#818CF8" stroke-width="1.6"/>
+  <text x="348" y="100" fill="#C7D2FE" font-family="Inter, sans-serif" font-size="12" font-weight="700">Offline VLM CPU Optimization</text>
+  <text x="348" y="122" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10.5">SmolVLM-256M-Instruct (No GPU)</text>
+
+  <text x="348" y="156" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="10.5">Latency Profile</text>
+  <rect x="348" y="164" width="244" height="14" rx="7" fill="#1E293B"/>
+  <rect x="348" y="164" width="176" height="14" rx="7" fill="#38BDF8"/>
+
+  <text x="348" y="204" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="10.5">Peak RSS Memory Footprint</text>
+  <rect x="348" y="212" width="244" height="14" rx="7" fill="#1E293B"/>
+  <rect x="348" y="212" width="132" height="14" rx="7" fill="#34D399"/>
+
+  <text x="348" y="256" fill="#A5B4FC" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">Controlled Threading &amp; Quantization</text>
+  <text x="348" y="272" fill="#64748B" font-family="Inter, sans-serif" font-size="9.5">Reproducible offline CPU benchmarks</text>
+
+  <text x="320" y="328" text-anchor="middle" fill="#64748B" font-family="Inter, sans-serif" font-size="11.5">Open-Source Full-Stack AI &amp; Edge Profiling</text>
+</svg>

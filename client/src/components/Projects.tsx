@@ -6,7 +6,7 @@ export default function Projects() {
   return (
     <section id="projects" className="py-16 md:py-24 bg-white">
       <div className="container mx-auto px-4">
-        <motion.h2 
+        <motion.h2
           className="text-3xl font-bold mb-12 text-center"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -21,80 +21,87 @@ export default function Projects() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projectsData.map((project, index) => (
-            <motion.div 
+            <motion.div
               key={index}
-              className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow group"
+              className="bg-white rounded-xl border border-slate-200/80 shadow-md overflow-hidden hover:shadow-xl transition-shadow group flex flex-col"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
-              viewport={{ once: true, margin: "-100px" }}
+              transition={{ duration: 0.45, delay: index * 0.07 }}
+              viewport={{ once: true, margin: "-80px" }}
             >
-              {project.imageUrl ? (
-                <div className="h-48 relative overflow-hidden bg-white flex items-center justify-center">
-                  <img 
-                    src={project.imageUrl} 
-                    alt={project.title} 
-                    className="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-300"
+              <div className="aspect-[16/9] w-full relative overflow-hidden bg-[#0B1120] border-b border-slate-200 flex items-center justify-center">
+                {project.imageUrl ? (
+                  <img
+                    src={project.imageUrl}
+                    alt={project.title}
+                    className="w-full h-full object-contain group-hover:scale-[1.02] transition-transform duration-300"
                   />
-                </div>
-              ) : (
-                <div className="h-48 bg-[#E5E5E5]/20 relative overflow-hidden">
-                  <div className="absolute inset-0 flex items-center justify-center text-4xl text-[#007ACC]/30 group-hover:scale-110 transition-transform">
+                ) : (
+                  <div className="flex items-center justify-center text-4xl text-[#38BDF8]/50">
                     <i className={`fas ${project.icon}`}></i>
                   </div>
-                </div>
-              )}
+                )}
+              </div>
 
-              <div className="p-6">
-                <div className="flex justify-between items-start mb-3">
+              <div className="p-6 flex flex-col flex-grow">
+                <div className="flex justify-between items-start gap-3 mb-3">
                   <div>
-                    <h3 className="text-lg font-bold group-hover:text-[#007ACC] transition-colors">{project.title}</h3>
-                    <p className="text-sm text-gray-600">{project.organization}, {project.year}</p>
+                    <h3 className="text-lg font-bold text-slate-900 group-hover:text-[#007ACC] transition-colors leading-snug">
+                      {project.title}
+                    </h3>
+                    <p className="text-xs font-medium text-gray-500 mt-1">
+                      {project.organization} · {project.year}
+                    </p>
                   </div>
                   {project.partnerLogo && (
-                    <img 
-                      src={project.partnerLogo} 
-                      alt="Partner logo" 
-                      className="w-10 h-10 object-contain"
+                    <img
+                      src={project.partnerLogo}
+                      alt="Partner emblem"
+                      className="w-9 h-9 rounded-lg object-contain shrink-0"
                     />
                   )}
                 </div>
 
-                <p className="text-sm text-gray-700 mb-3">
+                <p className="text-sm text-gray-700 mb-4 leading-relaxed">
                   {project.description}
                 </p>
 
                 {project.partnerDescription && (
-                  <div className="mb-3 bg-[#E5E5E5]/30 p-2 rounded text-xs text-gray-700 italic">
-                    <p>{project.partnerDescription}</p>
-                    <div className="flex flex-wrap gap-3 mt-1.5 not-italic">
-                      {"articleUrl" in project && project.articleUrl && (
+                  <div className="mb-4 bg-slate-50 border border-slate-200/70 p-3 rounded-lg text-xs text-gray-700 leading-relaxed">
+                    <p className="italic">{project.partnerDescription}</p>
+                    <div className="flex flex-wrap gap-3 mt-2 not-italic">
+                      {project.articleUrl && (
                         <Link
                           href={project.articleUrl}
-                          className="text-[#007ACC] font-medium hover:underline inline-flex items-center"
+                          className="text-[#007ACC] font-semibold hover:underline inline-flex items-center"
                         >
-                          <i className="fas fa-newspaper mr-1"></i>
+                          <i className="fas fa-newspaper mr-1.5"></i>
                           Read Tech Note
                         </Link>
                       )}
                       {project.partnerUrl && (
-                        <a 
-                          href={project.partnerUrl} 
-                          target="_blank" 
+                        <a
+                          href={project.partnerUrl}
+                          target="_blank"
                           rel="noopener noreferrer"
-                          className="text-[#007ACC] hover:underline inline-flex items-center"
+                          className="text-[#007ACC] font-medium hover:underline inline-flex items-center"
                         >
-                          <i className="fas fa-external-link-alt mr-1"></i>
-                          View Details
+                          <i className="fas fa-external-link-alt mr-1.5"></i>
+                          {project.partnerLinkLabel ?? "View Details"}
                         </a>
                       )}
                     </div>
                   </div>
                 )}
 
-                <div className="flex flex-wrap gap-2">
+                <div className="flex flex-wrap gap-1.5 mt-auto pt-2">
                   {project.technologies.map((tech, i) => (
-                    <span key={i} className="text-xs bg-[#E5E5E5]/40 px-2 py-1 rounded-full">{tech}</span>
+                    <span
+                      key={i}
+                      className="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-full"
+                    >
+                      {tech}
+                    </span>
                   ))}
                 </div>
               </div>

@@ -22,10 +22,10 @@ export default function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="mb-4 inline-flex items-center px-3 py-1 rounded-full bg-[#007ACC]/10 text-[#007ACC] text-sm font-medium"
+            className="mb-4 inline-flex items-center px-3 py-1 rounded-full bg-[#007ACC]/10 text-[#007ACC] text-sm font-medium whitespace-nowrap"
           >
             <span className="w-2 h-2 rounded-full bg-[#007ACC] mr-2 animate-pulse"></span>
-            AI Engineer · FPT Software AI Center
+            AI Engineer · Applied AI &amp; Edge Systems
           </motion.div>
 
           <h1 className="text-4xl md:text-5xl font-bold mb-3 text-[#2D2D2D] tracking-tight">
@@ -68,21 +68,21 @@ export default function Hero() {
           >
             <a
               href="#projects"
-              className="bg-[#007ACC] text-white px-5 py-2.5 rounded-md font-medium hover:bg-[#0069B4] transition-colors flex items-center text-sm"
+              className="bg-[#007ACC] text-white px-5 py-2.5 rounded-md font-medium hover:bg-[#0069B4] transition-colors inline-flex items-center text-sm whitespace-nowrap"
             >
               <i className="fas fa-laptop-code mr-2"></i>
               Featured Projects
             </a>
             <Link
               href="/blog"
-              className="border border-[#007ACC] text-[#007ACC] px-5 py-2.5 rounded-md font-medium hover:bg-[#007ACC]/10 transition-colors flex items-center text-sm"
+              className="border border-[#007ACC] text-[#007ACC] px-5 py-2.5 rounded-md font-medium hover:bg-[#007ACC]/10 transition-colors inline-flex items-center text-sm whitespace-nowrap"
             >
               <i className="fas fa-newspaper mr-2"></i>
               Tech Blog (EN / VI)
             </Link>
             <a
               href="#contact"
-              className="border border-gray-300 text-gray-700 px-5 py-2.5 rounded-md font-medium hover:bg-gray-100 transition-colors flex items-center text-sm"
+              className="border border-gray-300 text-gray-700 px-5 py-2.5 rounded-md font-medium hover:bg-gray-100 transition-colors inline-flex items-center text-sm whitespace-nowrap"
             >
               <i className="fas fa-envelope mr-2"></i>
               Get in Touch

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" fill="none">
+  <defs>
+    <linearGradient id="bg-ea" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-ea)"/>
+  <g stroke="#334155" stroke-width="1" opacity="0.35">
+    <path d="M0 90H640M0 180H640M0 270H640M160 0V360M320 0V360M480 0V360"/>
+  </g>
+  <rect x="24" y="22" width="218" height="26" rx="13" fill="#007ACC" fill-opacity="0.25" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="133" y="39" text-anchor="middle" fill="#E0F2FE" font-family="Inter, sans-serif" font-size="11" font-weight="600">MULTI-SERVICE AI PLATFORM</text>
+
+  <!-- Left: Clients -->
+  <rect x="34" y="106" width="136" height="128" rx="12" fill="#0B1120" stroke="#475569" stroke-width="1.5"/>
+  <text x="102" y="132" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11" font-weight="700">CONCURRENT USERS</text>
+  <rect x="52" y="148" width="100" height="20" rx="5" fill="#1E293B"/>
+  <rect x="52" y="176" width="100" height="20" rx="5" fill="#1E293B"/>
+  <rect x="52" y="204" width="100" height="20" rx="5" fill="#1E293B"/>
+  <text x="102" y="162" text-anchor="middle" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="10">Chat &amp; Workflows</text>
+  <text x="102" y="190" text-anchor="middle" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="10">Document QA</text>
+  <text x="102" y="218" text-anchor="middle" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="10">Multi-Model API</text>
+
+  <path d="M170 170H216" stroke="#38BDF8" stroke-width="2.5"/>
+  <polygon points="216,165 226,170 216,175" fill="#38BDF8"/>
+
+  <!-- Center: Hard-Cap Shield -->
+  <rect x="228" y="84" width="184" height="172" rx="16" fill="#0B1120" stroke="#38BDF8" stroke-width="2"/>
+  <path d="M320 102L350 114V138C350 156 337 171 320 178C303 171 290 156 290 138V114L320 102Z" fill="#007ACC" fill-opacity="0.25" stroke="#38BDF8" stroke-width="2"/>
+  <path d="M311 138L318 145L331 131" stroke="#34D399" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="320" y="202" text-anchor="middle" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="13" font-weight="700">Hard-Cap Billing Guard</text>
+  <text x="320" y="222" text-anchor="middle" fill="#7DD3FC" font-family="Inter, sans-serif" font-size="10.5">Race-Safe Quota Enforcement</text>
+  <text x="320" y="240" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10">Security Audit · QA Gate</text>
+
+  <path d="M412 170H458" stroke="#34D399" stroke-width="2.5"/>
+  <polygon points="458,165 468,170 458,175" fill="#34D399"/>
+
+  <!-- Right: Core Services -->
+  <rect x="470" y="96" width="136" height="44" rx="10" fill="#0B1120" stroke="#34D399" stroke-width="1.5"/>
+  <text x="538" y="123" text-anchor="middle" fill="#ECFDF5" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">LLM Gateway</text>
+
+  <rect x="470" y="150" width="136" height="44" rx="10" fill="#0B1120" stroke="#818CF8" stroke-width="1.5"/>
+  <text x="538" y="177" text-anchor="middle" fill="#EEF2FF" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">Redis / Event DLQ</text>
+
+  <rect x="470" y="204" width="136" height="44" rx="10" fill="#0B1120" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="538" y="231" text-anchor="middle" fill="#FEF3C7" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">Dynamic Env Config</text>
+
+  <text x="320" y="316" text-anchor="middle" fill="#64748B" font-family="Inter, sans-serif" font-size="11.5">Architectural Overview · Enterprise Production Safeguards</text>
+</svg>

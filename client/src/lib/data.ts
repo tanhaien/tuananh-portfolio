@@ -1,19 +1,19 @@
 // Experience Data
 export const experienceData = [
   {
-    company: "FPT Software AI Center",
+    company: "Global Enterprise AI Center",
     period: "Sep 2024 - Present",
     title: "AI Engineer (Full-time)",
     responsibilities: [
       "Engineering lead on a multi-service enterprise AI assistant platform: designed and shipped a race-safe hard-cap billing guard, contributed to multi-service architecture, QA verification, and security audits.",
-      "Built Physical AI surrogate models for Computational Fluid Dynamics (CFD) simulations for a Japanese enterprise client, achieving a 100/100 Customer Satisfaction Score (CSS).",
+      "Built Physical AI surrogate models for Computational Fluid Dynamics (CFD) simulations for an enterprise manufacturing client, achieving a 100/100 Customer Satisfaction Score (CSS).",
       "Led the Computer Vision track for an image-to-document translation pipeline alongside Edge AI perception and monitoring systems.",
-      "Optimized and quantized LLM/VLM, ASR/TTS, and Computer Vision workloads for smart-vehicle and embedded targets (Renesas / Edge).",
-      "Awarded an A performance rating in 2025; adopted agentic coding workflows and automated verification across delivery repositories."
+      "Optimized and quantized LLM/VLM, ASR/TTS, and Computer Vision workloads for smart-vehicle and embedded SoC targets.",
+      "Awarded an A annual performance rating in 2025; adopted agentic coding workflows and automated verification across delivery repositories."
     ],
-    logoUrl: "/images/organizations/fpt-logo.svg",
-    websiteUrl: "https://fptsoftware.com",
-    description: "FPT Software AI Center builds enterprise AI products, Edge AI systems, and Computer Vision solutions for global clients."
+    logoUrl: "/images/organizations/ai-center-logo.svg",
+    websiteUrl: "",
+    description: "Enterprise AI center building multi-service LLM platforms, Edge AI systems, Physical AI models, and Computer Vision solutions for global clients."
   },
   {
     company: "Mimosa Technology Ltd",
@@ -23,7 +23,7 @@ export const experienceData = [
       "Developed applied AI/ML components and workflow automation tailored to client requirements.",
       "Designed data processing pipelines and packaged production-ready API services."
     ],
-    logoUrl: "",
+    logoUrl: "/images/organizations/mimosa-logo.svg",
     websiteUrl: "",
     description: "Contract engineering focused on applied AI/ML and backend service integration."
   },
@@ -35,7 +35,7 @@ export const experienceData = [
       "Delivered data engineering and applied AI features under a technical service contract.",
       "Improved runtime reliability, regression testing, and deployment handoffs."
     ],
-    logoUrl: "",
+    logoUrl: "/images/organizations/udata-logo.svg",
     websiteUrl: "",
     description: "Contract engineering covering data pipelines and applied AI systems."
   },
@@ -95,14 +95,43 @@ export const experienceData = [
       "VCCorp (Apr 2021 - Oct 2021): Built Computer Vision prototypes and served inference models via production APIs.",
       "Tinasoft (Jun 2019 - Dec 2019): Optimized Computer Vision inference pipelines using Intel OpenVINO."
     ],
-    logoUrl: "",
+    logoUrl: "/images/organizations/intern-logo.svg",
     websiteUrl: "https://vccorp.vn/",
     description: "Early engineering internships focused on Computer Vision and inference APIs."
   }
 ];
 
+export interface ProjectItem {
+  title: string;
+  organization: string;
+  year: string;
+  description: string;
+  technologies: string[];
+  icon: string;
+  imageUrl?: string;
+  partnerLogo?: string;
+  partnerUrl?: string;
+  partnerLinkLabel?: string;
+  articleUrl?: string;
+  partnerDescription?: string;
+}
+
+export interface CollaboratorItem {
+  name: string;
+  title: string;
+  organization: string;
+  description: string;
+  imageUrl?: string;
+  linkedin?: string;
+  github?: string;
+  website?: string;
+  googleScholar?: string;
+  collaborationLabel?: string;
+  publications?: number;
+}
+
 // Projects Data
-export const projectsData = [
+export const projectsData: ProjectItem[] = [
   {
     title: "AI Infra Local Lab (Triton + Prometheus/Grafana)",
     organization: "Open-Source Lab · Infra-as-Code",
@@ -117,16 +146,28 @@ export const projectsData = [
     partnerDescription: "Stage 02B benchmark (16 concurrent requests): coalesced into 3 GPU batches (avg_batch_size = 5.33), p50 = 16.8 ms, avg_queue = 6.75 ms vs avg_compute = 0.10 ms."
   },
   {
+    title: "Real-Time Bilingual Digital Human on a Single 16 GiB GPU",
+    organization: "Applied AI Systems · Local WebRTC Stack",
+    year: "2026",
+    description: "End-to-end local voice-and-avatar pipeline running under CUDA MPS on a single 16 GiB GPU with zero cloud APIs: Silero VAD + Qwen3-ASR (TensorRT), LFM FP8 via vLLM with bilingual EN/VI NumberGuard & Interrupt RPC, streaming OmniVoice / VieNeu early-phrase TTS, and 25 fps Ditto talking-head avatar over LiveKit WebRTC.",
+    technologies: ["LiveKit WebRTC", "vLLM FP8", "TensorRT ASR", "CUDA MPS", "Streaming TTS", "25fps Avatar"],
+    icon: "fa-video",
+    imageUrl: "/images/projects/digital-human.svg",
+    partnerLogo: "",
+    partnerUrl: "",
+    partnerDescription: "Bi-directional audio, synced 25 fps avatar video, live captions, and barge-in turn interruption under a shared GPU lease."
+  },
+  {
     title: "Enterprise AI Assistant Platform (Multi-Service & Hard-Cap Billing)",
-    organization: "FPT Software AI Center · Production",
+    organization: "Global Enterprise AI Center · Production",
     year: "2026",
     description: "Engineering lead for a multi-service enterprise AI assistant: shipped a concurrency-safe hard-cap billing guard, dynamic environment configuration, QA regression verification, and security audits.",
-    technologies: ["Multi-Service AI", "Billing Hard-Cap", "LLM Product", "Security Audit", "QA Automation"],
+    technologies: ["Multi-Service AI", "Billing Hard-Cap", "LLM Gateway", "Security Audit", "QA Automation"],
     icon: "fa-shield-alt",
-    imageUrl: "/images/projects/ai-edge.svg",
-    partnerLogo: "/images/organizations/fpt-logo.svg",
-    partnerUrl: "https://fptsoftware.com",
-    partnerDescription: "Enterprise product work at FPT Software AI Center (summarized at an architectural level in compliance with NDA)."
+    imageUrl: "/images/projects/enterprise-ai-assistant.svg",
+    partnerLogo: "/images/organizations/ai-center-logo.svg",
+    partnerUrl: "",
+    partnerDescription: "Production enterprise platform work summarized at an architectural level in compliance with NDA."
   },
   {
     title: "Qwen3.6-35B MoE Local Inference Benchmark",
@@ -135,7 +176,7 @@ export const projectsData = [
     description: "Reproducible evaluation running a 35B-parameter Mixture-of-Experts model (~3B active per token) on a consumer RTX 3060 12GB + 32GB DDR4 setup via --n-cpu-moe offloading and MTP speculative decoding.",
     technologies: ["LLM Optimization", "MoE", "MTP Speculative Decoding", "llama.cpp", "RTX 3060 12GB"],
     icon: "fa-tachometer-alt",
-    imageUrl: "/images/projects/ai-edge.svg",
+    imageUrl: "/images/projects/qwen-moe-benchmark.svg",
     partnerLogo: "",
     partnerUrl: "https://github.com/tanhaien/qwen-moe-benchmark",
     partnerDescription: "Verified 75 tok/s average (87.5 tok/s peak) with published configs and full benchmark logs."
@@ -147,7 +188,7 @@ export const projectsData = [
     description: "Lightweight MCP middleware tackling the 'MCP Tax' through Tool Attention routing and lazy schema loading based on arXiv:2604.21816, compatible with standard MCP clients.",
     technologies: ["MCP", "Python", "Agent Harness", "Tool Routing", "Context Optimization"],
     icon: "fa-project-diagram",
-    imageUrl: "/images/projects/ai-edge.svg",
+    imageUrl: "/images/projects/tool-attention-mcp.svg",
     partnerLogo: "",
     partnerUrl: "https://github.com/tanhaien/tool-attention-mcp",
     partnerDescription: "Upstream 120-tool reference benchmark reports 91.9% lower marginal schema payload per turn."
@@ -159,34 +200,34 @@ export const projectsData = [
     description: "Five async Python microservices (~$0.09 compute per 1,000 rows, zero proxies) querying official US/EU public registries (CMS NPPES x Medicare, SAM.gov, USAspending, Grants.gov, SEC EDGAR Form D/8-K, EU VIES, GLEIF), paired with a Telegram Bot & Mini App.",
     technologies: ["Python Async", "Apify Actors", "MCP Server", "Telegram Mini App", "n8n"],
     icon: "fa-server",
-    imageUrl: "/images/projects/ai-edge.svg",
+    imageUrl: "/images/projects/b2b-data-mcp.svg",
     partnerLogo: "",
     partnerUrl: "https://github.com/tanhaien/apify-b2b-data-mcp-suite",
     partnerDescription: "5 live Pay-Per-Event Actors on Apify Store (unfeigned_caracal) integrated with b2b-deal-radar-bot and MCP/n8n workflows."
   },
   {
     title: "Physical AI Surrogate Modeling (CFD)",
-    organization: "FPT Software AI Center · Enterprise Delivery",
+    organization: "Global Enterprise AI Center · Enterprise Delivery",
     year: "2025",
-    description: "Developed neural surrogate models accelerating Computational Fluid Dynamics (CFD) evaluations for a Japanese enterprise partner, reducing simulation turnaround time.",
-    technologies: ["Physical AI", "Surrogate Modeling", "PyTorch", "Data Science"],
+    description: "Developed neural surrogate models accelerating Computational Fluid Dynamics (CFD) evaluations for an international enterprise partner, significantly reducing simulation turnaround time.",
+    technologies: ["Physical AI", "Surrogate Modeling", "PyTorch", "Scientific ML"],
     icon: "fa-chart-line",
-    imageUrl: "/images/projects/ai-edge.svg",
-    partnerLogo: "/images/organizations/softbank-logo.svg",
-    partnerUrl: "https://fptsoftware.com",
+    imageUrl: "/images/projects/cfd-surrogate.svg",
+    partnerLogo: "/images/organizations/ai-center-logo.svg",
+    partnerUrl: "",
     partnerDescription: "Delivered with a 100/100 Customer Satisfaction Score (CSS) in 2025."
   },
   {
     title: "Edge AI, Quantization & Document Vision Systems",
-    organization: "FPT Software AI Center · Automotive & Embedded",
+    organization: "Global Enterprise AI Center · Automotive & Embedded",
     year: "2024 - 2025",
-    description: "Production Edge AI and Vision engagements: embedded model quantization (Renesas MLOps), smart-vehicle assistant prototypes (IvyEdge), IoT face recognition benchmarks (RetinaFace), and solo Computer Vision ownership for a document translation system.",
-    technologies: ["Edge AI", "Quantization", "Computer Vision", "MLOps", "ONNX / TensorRT"],
+    description: "Production Edge AI and Vision engagements: embedded model quantization and MLOps pipelines, smart-vehicle assistant prototypes, IoT face recognition benchmarks (RetinaFace), and solo Computer Vision ownership for an image-to-document translation system.",
+    technologies: ["Edge AI", "INT8 Quantization", "Computer Vision", "MLOps", "ONNX / TensorRT"],
     icon: "fa-car",
-    imageUrl: "/images/projects/facial-recognition.svg",
-    partnerLogo: "/images/organizations/fpt-logo.svg",
-    partnerUrl: "https://fptsoftware.com",
-    partnerDescription: "Focused on shrinking model footprint and meeting tight latency budgets on target hardware."
+    imageUrl: "/images/projects/edge-vision-quant.svg",
+    partnerLogo: "/images/organizations/ai-center-logo.svg",
+    partnerUrl: "",
+    partnerDescription: "Focused on shrinking model footprint and meeting tight latency budgets on constrained edge targets."
   },
   {
     title: "RBAC-RAG ERP & Offline VLM CPU Optimization",
@@ -195,7 +236,7 @@ export const projectsData = [
     description: "ERP application combining Retrieval-Augmented Generation (RAG) with Cerbos RBAC access control (FastAPI + React + PostgreSQL + Docker), alongside methodical offline CPU latency and peak-RAM benchmarks for SmolVLM-256M-Instruct.",
     technologies: ["FastAPI", "React", "PostgreSQL", "Cerbos RBAC", "VLM on CPU"],
     icon: "fa-database",
-    imageUrl: "/images/projects/ai-edge.svg",
+    imageUrl: "/images/projects/rbac-rag-vlm.svg",
     partnerLogo: "",
     partnerUrl: "https://github.com/tanhaien/ai-erp-with-rag",
     partnerDescription: "Open-source repositories: ai-erp-with-rag and vlm-cpu-optimization on GitHub."
@@ -207,7 +248,7 @@ export const projectsData = [
     description: "Compressed TCN-GRU solar forecasting model (80% pruning + INT8 quantization, R² 91.1% with EEMD decomposition) and lightweight MobileNetV3 plant disease classifier deployed on Raspberry Pi (ASEAN IVO project).",
     technologies: ["TCN-GRU", "INT8 Quantization", "Pruning 80%", "MobileNetV3", "Raspberry Pi"],
     icon: "fa-solar-panel",
-    imageUrl: "/images/projects/solar-energy.svg",
+    imageUrl: "/images/projects/solar-edge.svg",
     partnerLogo: "/images/organizations/ptit-logo.svg",
     partnerUrl: "https://github.com/tanhaien/compressed-solar-forecast-edge",
     partnerDescription: "Published in IEEE Access (2025), IEEE RIVF (2023), and Mendel Journal (2022)."
@@ -281,20 +322,20 @@ export const publicationsData = [
 // Honors, Media & Certifications Data
 export const awardsData = [
   {
-    title: "FPT QACI Technology PhD Scholarship Offer & Chungta.vn Feature",
-    details: "FPT Corporation · Jun – Dec 2026",
-    logoUrl: "/images/organizations/fpt-logo.svg",
+    title: "QACI Technology PhD Scholarship Offer & Press Feature",
+    details: "Chungta.vn Feature · Jun – Dec 2026",
+    logoUrl: "/images/organizations/ai-center-logo.svg",
     issuerUrl: "https://chungta.vn/nguoi-fpt/chuong-trinh-tien-si-cong-nghe-fpt-qua-goc-nhin-nguoi-trong-cuoc-1141599.html",
     linkLabel: "Read Chungta.vn Feature",
-    description: "Featured on FPT's official news portal (Chungta.vn) sharing an engineering perspective on bridging Agentic AI and Edge AI with production systems, and subsequently received a QACI Technology PhD scholarship offer (up to 500M VND; opted to stay focused on full-time applied AI engineering)."
+    description: "Interviewed on Chungta.vn sharing an engineering perspective on bridging Agentic AI and Edge AI with production systems, and subsequently received a QACI Technology PhD scholarship offer (opted to stay focused on full-time applied AI engineering)."
   },
   {
-    title: "FPT Software — A Performance Rating & CSS 100",
-    details: "2025",
-    logoUrl: "/images/organizations/fpt-logo.svg",
-    issuerUrl: "https://fptsoftware.com",
-    linkLabel: "Organization",
-    description: "Earned an A annual performance rating at FPT Software AI Center and delivered a 100/100 Customer Satisfaction Score (CSS) on the CFD Surrogate Modeling engagement."
+    title: "Annual A Performance Rating & CSS 100/100 Delivery",
+    details: "Enterprise AI Center · 2025",
+    logoUrl: "/images/organizations/ai-center-logo.svg",
+    issuerUrl: "",
+    linkLabel: "",
+    description: "Earned an A annual performance rating and delivered a 100/100 Customer Satisfaction Score (CSS) on the Physical AI CFD Surrogate Modeling engagement."
   },
   {
     title: "NVIDIA GenAI LLMs Training Program",
@@ -313,12 +354,12 @@ export const awardsData = [
     description: "B2 English proficiency certification supporting international engineering collaboration and technical writing."
   },
   {
-    title: "LandingAI Computer Vision & GenAI Certs",
-    details: "FPT AIC · 2025",
-    logoUrl: "/images/organizations/fpt-logo.svg",
-    issuerUrl: "https://fptsoftware.com/ai-center",
-    linkLabel: "Issuer",
-    description: "Completed LandingAI Computer Vision and GenAI as Thought Partner certifications through FPT AI Center."
+    title: "LandingAI Computer Vision & GenAI Certifications",
+    details: "LandingAI · 2025",
+    logoUrl: "/images/organizations/ai-center-logo.svg",
+    issuerUrl: "",
+    linkLabel: "",
+    description: "Completed LandingAI Computer Vision and GenAI as Thought Partner technical certifications."
   },
   {
     title: "Fundamental of AI Agents — HuggingFace",
@@ -339,14 +380,14 @@ export const awardsData = [
 ];
 
 // Collaborators Data
-export const collaboratorsData = [
+export const collaboratorsData: CollaboratorItem[] = [
   {
     name: "Dr. Khoa NGUYEN",
     title: "AI Engineer",
-    organization: "FPT Software AI Center",
-    description: "AI Engineer at FPT Software AI Center focusing on vision inspection, RGB-D surface/obstacle detection, motor fault detection, and robotic perception applications. M.Sc. in Electrical Engineering from National Taiwan University of Science and Technology.",
+    organization: "Global Enterprise AI Center",
+    description: "AI Engineer focusing on vision inspection, RGB-D surface/obstacle detection, motor fault detection, and robotic perception applications. M.Sc. in Electrical Engineering from National Taiwan University of Science and Technology.",
     imageUrl: "/images/collaborators/khoa-nguyen.svg",
-    email: "khoanguyen@fptsoftware.com",
+    collaborationLabel: "Edge AI & Robotic Perception",
     googleScholar: "https://scholar.google.com/citations?user=KhoaNguyen",
     publications: 2
   }

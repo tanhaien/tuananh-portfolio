@@ -69,7 +69,7 @@ export default function About() {
             <div className="mb-8">
               <h3 className="text-xl font-semibold mb-3">Professional Summary</h3>
               <p className="text-gray-700 mb-3 leading-relaxed">
-                AI Engineer at <strong>FPT Software AI Center</strong> working across multi-service enterprise LLM products, Physical AI surrogate modeling (CFD), Edge AI &amp; Computer Vision optimization, MCP middleware, and local inference infrastructure.
+                AI Engineer working at a <strong>Global Enterprise AI Center</strong> across multi-service enterprise LLM products, Physical AI surrogate modeling (CFD), Edge AI &amp; Computer Vision optimization, MCP middleware, and local inference infrastructure.
               </p>
               <p className="text-gray-700 leading-relaxed">
                 I prefer measurement over hype: declarative Infra-as-Code, reproducible benchmarks, and written incident postmortems so every system can be audited and rebuilt cleanly.
@@ -125,7 +125,7 @@ export default function About() {
                 </div>
                 <div className="bg-[#E5E5E5]/20 p-4 rounded-lg">
                   <p className="leading-relaxed">
-                    <strong>FPT QACI Technology PhD Feature (Chungta.vn, Jun 2026):</strong> Interviewed on bridging Agentic AI and Edge AI directly with production products (<em>&ldquo;making AI smarter, yet lighter and more practical&rdquo;</em>) and subsequently received a QACI PhD scholarship offer (opted to remain focused on applied industry engineering).{" "}
+                    <strong>QACI Technology PhD Scholarship Offer &amp; Press Feature (Jun 2026):</strong> Interviewed on Chungta.vn on bridging Agentic AI and Edge AI directly with production products (<em>&ldquo;making AI smarter, yet lighter and more practical&rdquo;</em>) and subsequently received a QACI Technology PhD scholarship offer (opted to remain focused on full-time applied industry engineering).{" "}
                     <a
                       href="https://chungta.vn/nguoi-fpt/chuong-trinh-tien-si-cong-nghe-fpt-qua-goc-nhin-nguoi-trong-cuoc-1141599.html"
                       target="_blank"
